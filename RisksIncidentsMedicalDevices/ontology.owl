@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
-<rdf:RDF xmlns="http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/"
-     xml:base="http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/"
+<rdf:RDF xmlns="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#"
+     xml:base="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology"
      xmlns:dc="http://purl.org/dc/elements/1.1/"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -17,7 +17,7 @@
      xmlns:Ontology="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#">
     <owl:Ontology rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology">
         <owl:versionIRI rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology"/>
-        <terms:title xml:lang="en">Risk and Incidents associated to Medical Devices</terms:title>
+        <terms:title xml:lang="en">Risks and Incidents associated to Medical Devices</terms:title>
     </owl:Ontology>
     
 
@@ -30,10 +30,12 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
+
     
 
 
     <!-- http://purl.org/dc/elements/1.1/creator -->
+
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/creator"/>
     
@@ -41,11 +43,13 @@
 
     <!-- http://purl.org/dc/elements/1.1/date -->
 
+
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/date"/>
     
 
 
     <!-- http://purl.org/dc/terms/title -->
+
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
     
@@ -53,11 +57,13 @@
 
     <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
 
+
     <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
     
 
 
     <!-- http://www.w3.org/1999/02/22-rdf-syntax-ns#sameAs -->
+
 
     <owl:AnnotationProperty rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#sameAs"/>
     
@@ -71,10 +77,12 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
+
     
 
 
     <!-- http://www.w3.org/2001/XMLSchema#date -->
+
 
     <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
     
@@ -88,10 +96,12 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
+
     
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#affectedDeviceType -->
+
 
     <owl:ObjectProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#affectedDeviceType">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
@@ -108,6 +118,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCompetentAuthority -->
 
+
     <owl:ObjectProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCompetentAuthority">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
         <rdfs:domain rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer"/>
@@ -123,6 +134,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCorrectiveAction -->
 
+
     <owl:ObjectProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCorrectiveAction">
         <owl:inverseOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated"/>
         <rdfs:domain rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident"/>
@@ -137,6 +149,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice -->
+
 
     <owl:ObjectProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
@@ -154,6 +167,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated -->
 
+
     <owl:ObjectProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
         <rdfs:domain rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction"/>
@@ -168,6 +182,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasReportingEntity -->
+
 
     <owl:ObjectProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasReportingEntity">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
@@ -184,6 +199,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasRisk -->
 
+
     <owl:ObjectProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasRisk">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
         <rdfs:domain rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident"/>
@@ -199,6 +215,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isDeviceOf -->
 
+
     <owl:ObjectProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isDeviceOf">
         <rdfs:domain rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device"/>
         <rdfs:range rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident"/>
@@ -212,6 +229,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#schema:manufacturer -->
+
 
     <owl:ObjectProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#schema:manufacturer">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
@@ -232,10 +250,12 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
+
     
 
 
     <!-- http://schema.org/country -->
+
 
     <owl:DatatypeProperty rdf:about="http://schema.org/country">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
@@ -249,6 +269,7 @@
 
     <!-- http://schema.org/description -->
 
+
     <owl:DatatypeProperty rdf:about="http://schema.org/description">
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:isDefinedBy>http://schema.org/description</rdfs:isDefinedBy>
@@ -258,6 +279,7 @@
 
 
     <!-- http://schema.org/email -->
+
 
     <owl:DatatypeProperty rdf:about="http://schema.org/email">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
@@ -269,6 +291,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsActive -->
+
 
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsActive">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
@@ -285,6 +308,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable -->
 
+
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device"/>
@@ -299,6 +323,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsReusable -->
+
 
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsReusable">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
@@ -315,6 +340,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#actionDate -->
 
+
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#actionDate">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction"/>
@@ -329,6 +355,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#authorizationNumber -->
+
 
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#authorizationNumber">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
@@ -345,6 +372,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#closureDate -->
 
+
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#closureDate">
         <rdfs:domain rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
@@ -358,6 +386,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#correctiveActionTaken -->
+
 
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#correctiveActionTaken">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
@@ -374,6 +403,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#countriesAffected -->
 
+
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#countriesAffected">
         <rdfs:domain rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
@@ -387,6 +417,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#detectionDate -->
+
 
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#detectionDate">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
@@ -403,6 +434,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#devicesAffected -->
 
+
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#devicesAffected">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction"/>
@@ -417,6 +449,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedFscaRef -->
+
 
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedFscaRef">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
@@ -433,6 +466,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedIncidentRef -->
 
+
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedIncidentRef">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident"/>
@@ -447,6 +481,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedSrn -->
+
 
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedSrn">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
@@ -463,6 +498,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eventDate -->
 
+
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eventDate">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident"/>
@@ -477,6 +513,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#imdrfCode -->
+
 
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#imdrfCode">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
@@ -493,6 +530,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#intendedPurpose -->
 
+
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#intendedPurpose">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device"/>
@@ -507,6 +545,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isIvd -->
+
 
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isIvd">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
@@ -523,6 +562,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#outcome -->
 
+
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#outcome">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident"/>
@@ -537,6 +577,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#patienSex -->
+
 
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#patienSex">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
@@ -553,6 +594,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#reportDate -->
 
+
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#reportDate">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:domain rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident"/>
@@ -568,6 +610,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#scope -->
 
+
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#scope">
         <rdfs:domain rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
@@ -581,6 +624,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#udiDi -->
+
 
     <owl:DatatypeProperty rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#udiDi">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
@@ -597,6 +641,7 @@
 
     <!-- http://xmlns.com/foaf/0.1/age -->
 
+
     <owl:DatatypeProperty rdf:about="http://xmlns.com/foaf/0.1/age">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
@@ -608,6 +653,7 @@
 
 
     <!-- http://xmlns.com/foaf/0.1/name -->
+
 
     <owl:DatatypeProperty rdf:about="http://xmlns.com/foaf/0.1/name">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
@@ -627,16 +673,19 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
+
     
 
 
     <!-- http://schema.org/Event -->
+
 
     <owl:Class rdf:about="http://schema.org/Event"/>
     
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType">
         <dc:creator>lorena.aranda</dc:creator>
@@ -650,6 +699,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActiveDevice -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActiveDevice">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType"/>
     </owl:Class>
@@ -657,6 +707,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActiveImplant -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActiveImplant">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType"/>
@@ -666,6 +717,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassI -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassI">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass"/>
     </owl:Class>
@@ -673,6 +725,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIII -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIII">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass"/>
@@ -682,6 +735,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIIa -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIIa">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass"/>
     </owl:Class>
@@ -689,6 +743,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIIb -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIIb">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass"/>
@@ -698,6 +753,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Closed -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Closed">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Status"/>
         <owl:disjointWith rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Open"/>
@@ -706,6 +762,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CompetentAuthority -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CompetentAuthority">
         <dc:creator>lorena.aranda</dc:creator>
@@ -719,6 +776,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ContaminationRisk -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ContaminationRisk">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType"/>
     </owl:Class>
@@ -726,6 +784,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction">
         <rdfs:subClassOf>
@@ -746,6 +805,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Critical -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Critical">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Severity"/>
     </owl:Class>
@@ -754,6 +814,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CybersecurityRisk -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CybersecurityRisk">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType"/>
     </owl:Class>
@@ -761,6 +822,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device">
         <rdfs:subClassOf>
@@ -781,6 +843,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceFailure -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceFailure">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory"/>
     </owl:Class>
@@ -788,6 +851,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DevicePerformance -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DevicePerformance">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory"/>
@@ -797,6 +861,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceSafety -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceSafety">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory"/>
     </owl:Class>
@@ -804,6 +869,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType">
         <dc:creator>lorena.aranda</dc:creator>
@@ -817,6 +883,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DiagnosticError -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DiagnosticError">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory"/>
     </owl:Class>
@@ -824,6 +891,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DiagnosticRisk -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DiagnosticRisk">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType"/>
@@ -833,6 +901,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#High -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#High">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Probability"/>
     </owl:Class>
@@ -840,6 +909,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IVDR -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IVDR">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RegulatoryFramework"/>
@@ -849,6 +919,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ImplantableActiveDevice -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ImplantableActiveDevice">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType"/>
     </owl:Class>
@@ -856,6 +927,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ImplantableDevice -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ImplantableDevice">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType"/>
@@ -865,6 +937,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InSituCorrection -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InSituCorrection">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType"/>
     </owl:Class>
@@ -873,6 +946,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InVitroDiagnosticDevice -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InVitroDiagnosticDevice">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType"/>
     </owl:Class>
@@ -880,6 +954,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident">
         <rdfs:subClassOf rdf:resource="http://schema.org/Event"/>
@@ -908,6 +983,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IncidentType -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IncidentType">
         <dc:creator>lorena.aranda</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-04-19T16:30:00</dc:date>
@@ -920,6 +996,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InfectionRisk -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InfectionRisk">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType"/>
     </owl:Class>
@@ -927,6 +1004,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InjuryRisk -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InjuryRisk">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType"/>
@@ -936,6 +1014,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InterferenceRisk -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InterferenceRisk">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType"/>
     </owl:Class>
@@ -943,6 +1022,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Low -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Low">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Probability"/>
@@ -952,6 +1032,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MDR -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MDR">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RegulatoryFramework"/>
     </owl:Class>
@@ -960,6 +1041,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MalfunctionRisk -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MalfunctionRisk">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType"/>
     </owl:Class>
@@ -967,6 +1049,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology/foaf:Organization"/>
@@ -987,6 +1070,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MaterialRisk -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MaterialRisk">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType"/>
     </owl:Class>
@@ -994,6 +1078,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Medium -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Medium">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Probability"/>
@@ -1003,6 +1088,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Moderate -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Moderate">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Severity"/>
     </owl:Class>
@@ -1010,6 +1096,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#NearMissIncident -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#NearMissIncident">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IncidentType"/>
@@ -1019,6 +1106,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Open -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Open">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Status"/>
     </owl:Class>
@@ -1027,6 +1115,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#PatientHarm -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#PatientHarm">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory"/>
     </owl:Class>
@@ -1034,6 +1123,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Probability -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Probability">
         <dc:creator>lorena.aranda</dc:creator>
@@ -1047,6 +1137,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ProductQuality -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ProductQuality">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory"/>
     </owl:Class>
@@ -1054,6 +1145,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RadiationRisk -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RadiationRisk">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType"/>
@@ -1063,6 +1155,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Recall -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Recall">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType"/>
     </owl:Class>
@@ -1070,6 +1163,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RegulatoryFramework -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RegulatoryFramework">
         <dc:creator>lorena.aranda</dc:creator>
@@ -1083,6 +1177,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk">
         <dc:creator>lorena.aranda</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-04-19T16:30:00</dc:date>
@@ -1094,6 +1189,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory">
         <dc:creator>lorena.aranda</dc:creator>
@@ -1107,6 +1203,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass">
         <dc:creator>lorena.aranda</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-04-19T16:30:00</dc:date>
@@ -1118,6 +1215,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType">
         <dc:creator>lorena.aranda</dc:creator>
@@ -1131,6 +1229,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SafetyAlert -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SafetyAlert">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType"/>
     </owl:Class>
@@ -1138,6 +1237,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SelfTestDevice -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SelfTestDevice">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType"/>
@@ -1147,6 +1247,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Serious -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Serious">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Severity"/>
     </owl:Class>
@@ -1155,6 +1256,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SeriousIncident -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SeriousIncident">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IncidentType"/>
     </owl:Class>
@@ -1162,6 +1264,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Severity -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Severity">
         <dc:creator>lorena.aranda</dc:creator>
@@ -1175,6 +1278,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SingleUseDevice -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SingleUseDevice">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType"/>
     </owl:Class>
@@ -1183,6 +1287,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SoftwareRisk -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SoftwareRisk">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType"/>
     </owl:Class>
@@ -1190,6 +1295,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Status -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Status">
         <dc:creator>lorena.aranda</dc:creator>
@@ -1203,6 +1309,7 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#UserNotice -->
 
+
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#UserNotice">
         <rdfs:subClassOf rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType"/>
     </owl:Class>
@@ -1210,6 +1317,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology/foaf:Organization -->
+
 
     <owl:Class rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology/foaf:Organization"/>
     
@@ -1223,22 +1331,24 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
+
     
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001 -->
 
+
     <owl:NamedIndividual rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001">
         <rdf:type rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction"/>
         <rdf:type rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Open"/>
         <rdf:type rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SafetyAlert"/>
-        <Ontology:hasIncidentAssociated rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001"/>
+        <hasIncidentAssociated rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001"/>
         <schema1:description>Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0 - 3.0</schema1:description>
-        <Ontology:actionDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-01</Ontology:actionDate>
-        <Ontology:countriesAffected>EU-wide</Ontology:countriesAffected>
-        <Ontology:devicesAffected rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">850</Ontology:devicesAffected>
-        <Ontology:eudamedFscaRef>EU-FSCA-2024-000001</Ontology:eudamedFscaRef>
-        <Ontology:scope>All HeartMate 3 LVAD units implanted since 2020</Ontology:scope>
+        <actionDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-01</actionDate>
+        <countriesAffected>EU-wide</countriesAffected>
+        <devicesAffected rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">850</devicesAffected>
+        <eudamedFscaRef>EU-FSCA-2024-000001</eudamedFscaRef>
+        <scope>All HeartMate 3 LVAD units implanted since 2020</scope>
         <rdfs:comment xml:lang="en">Corrective action taken with ID FSCA-001</rdfs:comment>
         <rdfs:label xml:lang="en">correctiva action</rdfs:label>
     </owl:NamedIndividual>
@@ -1247,18 +1357,19 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001 -->
 
+
     <owl:NamedIndividual rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001">
         <rdf:type rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIII"/>
         <rdf:type rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device"/>
         <rdf:type rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ImplantableActiveDevice"/>
         <rdf:type rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MDR"/>
         <schema:manufacturer rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001"/>
-        <Ontology:IsActive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Ontology:IsActive>
-        <Ontology:IsImplantable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Ontology:IsImplantable>
-        <Ontology:IsReusable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</Ontology:IsReusable>
-        <Ontology:intendedPurpose>Ventricular assist device for end-stage heart failure</Ontology:intendedPurpose>
-        <Ontology:isIvd rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</Ontology:isIvd>
-        <Ontology:udiDi>(01)00380740009095</Ontology:udiDi>
+        <IsActive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</IsActive>
+        <IsImplantable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</IsImplantable>
+        <IsReusable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</IsReusable>
+        <intendedPurpose>Ventricular assist device for end-stage heart failure</intendedPurpose>
+        <isIvd rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</isIvd>
+        <udiDi>(01)00380740009095</udiDi>
         <foaf:name>HeartMate 3 LVAD</foaf:name>
         <rdfs:comment xml:lang="en">Device involved in incident with ID DEV-001</rdfs:comment>
         <rdfs:label xml:lang="en">device</rdfs:label>
@@ -1268,21 +1379,22 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001 -->
 
+
     <owl:NamedIndividual rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001">
         <rdf:type rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident"/>
         <rdf:type rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SeriousIncident"/>
-        <Ontology:hasDevice rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001"/>
-        <Ontology:hasReportingEntity rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001"/>
-        <Ontology:hasRisk rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003"/>
+        <hasDevice rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001"/>
+        <hasReportingEntity rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001"/>
+        <hasRisk rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003"/>
         <schema1:country>Germany</schema1:country>
         <schema1:description>Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocaridography.</schema1:description>
-        <Ontology:correctiveActionTaken rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</Ontology:correctiveActionTaken>
-        <Ontology:detectionDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-10</Ontology:detectionDate>
-        <Ontology:eudamedIncidentRef>EU-INC-2024-000001</Ontology:eudamedIncidentRef>
-        <Ontology:eventDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-08</Ontology:eventDate>
-        <Ontology:outcome>Serious patient injury - embolic stroke</Ontology:outcome>
-        <Ontology:patienSex>Male</Ontology:patienSex>
-        <Ontology:reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2021-01-15</Ontology:reportDate>
+        <correctiveActionTaken rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</correctiveActionTaken>
+        <detectionDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-10</detectionDate>
+        <eudamedIncidentRef>EU-INC-2024-000001</eudamedIncidentRef>
+        <eventDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-08</eventDate>
+        <outcome>Serious patient injury - embolic stroke</outcome>
+        <patienSex>Male</patienSex>
+        <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2021-01-15</reportDate>
         <foaf:age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">58</foaf:age>
         <rdfs:comment xml:lang="en">Medical incident with ID INC-001</rdfs:comment>
         <rdfs:label xml:lang="en">incident</rdfs:label>
@@ -1292,13 +1404,14 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001 -->
 
+
     <owl:NamedIndividual rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001">
         <rdf:type rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer"/>
-        <Ontology:hasCompetentAuthority rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Health_Products_Regulatory_Authority_(HPRA)"/>
+        <hasCompetentAuthority rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Health_Products_Regulatory_Authority_(HPRA)"/>
         <schema1:country>Ireland</schema1:country>
         <schema1:email>regulatory@medtronic.com</schema1:email>
-        <Ontology:authorizationNumber>IE/2017/001234</Ontology:authorizationNumber>
-        <Ontology:eudamedSrn>SRN-IE-MED-0001</Ontology:eudamedSrn>
+        <authorizationNumber>IE/2017/001234</authorizationNumber>
+        <eudamedSrn>SRN-IE-MED-0001</eudamedSrn>
         <foaf:name>Medtronic plc</foaf:name>
         <rdf:sameAs>https://dbpedia.org/page/Medtronic</rdf:sameAs>
         <rdfs:comment xml:lang="en">Manufacturer of the device implicated in incident with ID MAN-001</rdfs:comment>
@@ -1309,15 +1422,16 @@
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003 -->
 
+
     <owl:NamedIndividual rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003">
         <rdf:type rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Critical"/>
         <rdf:type rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InjuryRisk"/>
         <rdf:type rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Low"/>
         <rdf:type rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#PatientHarm"/>
         <rdf:type rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk"/>
-        <Ontology:affectedDeviceType rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001"/>
+        <affectedDeviceType rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001"/>
         <schema1:description>Thrombus formation on device surface causing embolic events</schema1:description>
-        <Ontology:imdrfCode>A0201</Ontology:imdrfCode>
+        <imdrfCode>A0201</imdrfCode>
         <foaf:name>Thrombosis - device-related</foaf:name>
         <rdfs:comment xml:lang="en">Risk associated to incident with ID RSK-003</rdfs:comment>
         <rdfs:label xml:lang="en">risk</rdfs:label>
@@ -1326,6 +1440,7 @@
 
 
     <!-- http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Health_Products_Regulatory_Authority_(HPRA) -->
+
 
     <owl:NamedIndividual rdf:about="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Health_Products_Regulatory_Authority_(HPRA)">
         <rdf:type rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CompetentAuthority"/>
@@ -1342,6 +1457,7 @@
     //
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
+
 
     <rdf:Description>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
@@ -1379,11 +1495,45 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/a">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
     <rdf:Description rdf:about="http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d">
         <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
     </rdf:Description>
-    <rdf:Description rdf:about="http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/a">
-        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>ClosedCorrectiveAction</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#closureDate"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/a"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Closed"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/a"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
     </rdf:Description>
     <rdf:Description>
         <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
@@ -1477,42 +1627,10 @@
             </rdf:Description>
         </swrl:head>
     </rdf:Description>
-    <rdf:Description>
-        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
-        <rdfs:comment></rdfs:comment>
-        <rdfs:label>ClosedCorrectiveAction</rdfs:label>
-        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
-        <swrl:body>
-            <rdf:Description>
-                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
-                <rdf:first>
-                    <rdf:Description>
-                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
-                        <swrl:propertyPredicate rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#closureDate"/>
-                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/a"/>
-                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d"/>
-                    </rdf:Description>
-                </rdf:first>
-                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-            </rdf:Description>
-        </swrl:body>
-        <swrl:head>
-            <rdf:Description>
-                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
-                <rdf:first>
-                    <rdf:Description>
-                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
-                        <swrl:classPredicate rdf:resource="http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Closed"/>
-                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/a"/>
-                    </rdf:Description>
-                </rdf:first>
-                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-            </rdf:Description>
-        </swrl:head>
-    </rdf:Description>
 </rdf:RDF>
 
 
 
-<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+<!-- Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/ -->
+
 

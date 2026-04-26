@@ -1,6 +1,6 @@
 <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
 <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology> <http://www.w3.org/2002/07/owl#versionIRI> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology> .
-<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology> <http://purl.org/dc/terms/title> "Risk and Incidents associated to Medical Devices"@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology> <http://purl.org/dc/terms/title> "Risks and Incidents associated to Medical Devices"@en .
 # 
 # 
 # #################################################################

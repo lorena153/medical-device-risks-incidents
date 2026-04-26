@@ -330,7 +330,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
   "http://purl.org/dc/terms/title" : [ {
     "@language" : "en",
-    "@value" : "Risk and Incidents associated to Medical Devices"
+    "@value" : "Risks and Incidents associated to Medical Devices"
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
     "@id" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology"

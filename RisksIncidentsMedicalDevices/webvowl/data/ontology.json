@@ -4,14 +4,14 @@
     "languages" : [ "en", "undefined" ],
     "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://schema.org", "http://www.w3.org/2002/07/owl", "http://www.w3.org/2000/01/rdf-schema", "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology", "http://www.w3.org/2001/XMLSchema", "http://xmlns.com/foaf/0.1" ],
     "title" : {
-      "en" : "Risk and Incidents associated to Medical Devices"
+      "en" : "Risks and Incidents associated to Medical Devices"
     },
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
     "other" : {
       "title" : [ {
         "identifier" : "title",
         "language" : "en",
-        "value" : "Risk and Incidents associated to Medical Devices",
+        "value" : "Risks and Incidents associated to Medical Devices",
         "type" : "label"
       } ]
     }
@@ -30,7 +30,7 @@
     "id" : "2",
     "type" : "owl:Class"
   }, {
-    "id" : "15",
+    "id" : "12",
     "type" : "owl:Class"
   }, {
     "id" : "20",
@@ -144,10 +144,10 @@
     "id" : "99",
     "type" : "owl:Class"
   }, {
-    "id" : "100",
+    "id" : "31",
     "type" : "owl:Class"
   }, {
-    "id" : "31",
+    "id" : "105",
     "type" : "owl:Class"
   }, {
     "id" : "106",
@@ -159,7 +159,7 @@
     "id" : "109",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "17",
+    "id" : "14",
     "type" : "owl:Class"
   }, {
     "id" : "95",
@@ -183,13 +183,13 @@
     "id" : "57",
     "type" : "owl:Class"
   }, {
-    "id" : "13",
+    "id" : "19",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "115",
+    "id" : "98",
     "type" : "owl:Class"
   }, {
-    "id" : "98",
+    "id" : "116",
     "type" : "owl:Class"
   }, {
     "id" : "45",
@@ -201,7 +201,7 @@
     "id" : "64",
     "type" : "owl:Class"
   }, {
-    "id" : "105",
+    "id" : "104",
     "type" : "owl:Class"
   }, {
     "id" : "127",
@@ -210,31 +210,31 @@
     "id" : "4",
     "type" : "owl:Class"
   }, {
-    "id" : "104",
+    "id" : "103",
     "type" : "owl:Class"
   }, {
     "id" : "81",
     "type" : "owl:Class"
   }, {
-    "id" : "14",
+    "id" : "11",
     "type" : "owl:Class"
   }, {
     "id" : "122",
     "type" : "owl:Class"
   }, {
-    "id" : "102",
+    "id" : "100",
     "type" : "owl:Class"
   }, {
     "id" : "101",
     "type" : "owl:Class"
   }, {
+    "id" : "13",
+    "type" : "owl:Class"
+  }, {
+    "id" : "102",
+    "type" : "owl:Class"
+  }, {
     "id" : "16",
-    "type" : "owl:Class"
-  }, {
-    "id" : "103",
-    "type" : "owl:Class"
-  }, {
-    "id" : "19",
     "type" : "owl:Class"
   }, {
     "id" : "68",
@@ -243,7 +243,7 @@
     "id" : "148",
     "type" : "owl:Class"
   }, {
-    "id" : "12",
+    "id" : "18",
     "type" : "owl:Class"
   }, {
     "id" : "52",
@@ -252,16 +252,16 @@
     "id" : "123",
     "type" : "owl:Class"
   }, {
-    "id" : "149",
-    "type" : "owl:Class"
-  }, {
     "id" : "152",
     "type" : "owl:Class"
   }, {
-    "id" : "116",
+    "id" : "149",
     "type" : "owl:Class"
   }, {
     "id" : "150",
+    "type" : "owl:Class"
+  }, {
+    "id" : "115",
     "type" : "owl:Class"
   }, {
     "id" : "69",
@@ -279,7 +279,7 @@
     "id" : "125",
     "type" : "owl:Class"
   }, {
-    "id" : "18",
+    "id" : "15",
     "type" : "owl:Class"
   }, {
     "id" : "151",
@@ -338,7 +338,7 @@
       "IRI-based" : "DeviceType",
       "en" : "Device Type"
     },
-    "subClasses" : [ "14", "15", "16", "17", "1", "18", "19" ],
+    "subClasses" : [ "11", "12", "13", "14", "1", "15", "16" ],
     "comment" : {
       "en" : "Represents the type or category of a medical device based on its characteristics or intended use."
     },
@@ -350,7 +350,7 @@
     "label" : {
       "IRI-based" : "InVitroDiagnosticDevice"
     },
-    "id" : "15",
+    "id" : "12",
     "superClasses" : [ "2" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
@@ -821,16 +821,6 @@
     "id" : "99",
     "superClasses" : [ "31" ]
   }, {
-    "iri" : "http://schema.org/Event",
-    "baseIri" : "http://schema.org",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "Event"
-    },
-    "subClasses" : [ "4" ],
-    "attributes" : [ "external" ],
-    "id" : "100"
-  }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType",
     "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
     "instances" : 0,
@@ -858,11 +848,21 @@
       "IRI-based" : "RiskType",
       "en" : "Risk Type"
     },
-    "subClasses" : [ "96", "99", "42", "101", "102", "30", "103", "104", "34", "105" ],
+    "subClasses" : [ "96", "99", "42", "100", "101", "30", "102", "103", "34", "104" ],
     "comment" : {
       "en" : "Represents a specific type of risk associated with a medical device."
     },
     "id" : "31"
+  }, {
+    "iri" : "http://schema.org/Event",
+    "baseIri" : "http://schema.org",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Event"
+    },
+    "subClasses" : [ "4" ],
+    "attributes" : [ "external" ],
+    "id" : "105"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#integer",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
@@ -891,7 +891,7 @@
     "label" : {
       "IRI-based" : "ImplantableDevice"
     },
-    "id" : "17",
+    "id" : "14",
     "superClasses" : [ "2" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
@@ -960,19 +960,10 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "13",
+    "id" : "19",
     "label" : {
       "IRI-based" : "boolean"
     }
-  }, {
-    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DiagnosticError",
-    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "DiagnosticError"
-    },
-    "id" : "115",
-    "superClasses" : [ "41" ]
   }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Status",
     "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
@@ -1001,11 +992,20 @@
       "IRI-based" : "Status",
       "en" : "Corrective Action Status"
     },
-    "subClasses" : [ "116", "97" ],
+    "subClasses" : [ "115", "97" ],
     "comment" : {
       "en" : "Represents the current state or status of an entity, such as an incident or corrective action."
     },
     "id" : "98"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DiagnosticError",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DiagnosticError"
+    },
+    "id" : "116",
+    "superClasses" : [ "41" ]
   }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SafetyAlert",
     "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
@@ -1054,7 +1054,7 @@
       "IRI-based" : "RiskCategory",
       "en" : "Risk Category"
     },
-    "subClasses" : [ "40", "115", "120", "122", "82", "123" ],
+    "subClasses" : [ "40", "116", "120", "122", "82", "123" ],
     "comment" : {
       "en" : "Represents a high-level category used to classify risks associated with medical devices."
     },
@@ -1120,7 +1120,7 @@
         "en" : "risk"
       }
     } ],
-    "id" : "105",
+    "id" : "104",
     "superClasses" : [ "31" ]
   }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#NearMissIncident",
@@ -1174,7 +1174,7 @@
       "en" : "Represents an event or occurrence involving a medical device that may lead to or result from a risk."
     },
     "id" : "4",
-    "superClasses" : [ "100" ]
+    "superClasses" : [ "105" ]
   }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InfectionRisk",
     "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
@@ -1182,7 +1182,7 @@
     "label" : {
       "IRI-based" : "InfectionRisk"
     },
-    "id" : "104",
+    "id" : "103",
     "superClasses" : [ "31" ]
   }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IncidentType",
@@ -1235,7 +1235,7 @@
         "en" : "device"
       }
     } ],
-    "id" : "14",
+    "id" : "11",
     "superClasses" : [ "2" ]
   }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceFailure",
@@ -1247,20 +1247,20 @@
     "id" : "122",
     "superClasses" : [ "41" ]
   }, {
-    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MaterialRisk",
-    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "MaterialRisk"
-    },
-    "id" : "102",
-    "superClasses" : [ "31" ]
-  }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ContaminationRisk",
     "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
     "instances" : 0,
     "label" : {
       "IRI-based" : "ContaminationRisk"
+    },
+    "id" : "100",
+    "superClasses" : [ "31" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MaterialRisk",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MaterialRisk"
     },
     "id" : "101",
     "superClasses" : [ "31" ]
@@ -1271,7 +1271,7 @@
     "label" : {
       "IRI-based" : "ActiveDevice"
     },
-    "id" : "16",
+    "id" : "13",
     "superClasses" : [ "2" ]
   }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SoftwareRisk",
@@ -1280,7 +1280,7 @@
     "label" : {
       "IRI-based" : "SoftwareRisk"
     },
-    "id" : "103",
+    "id" : "102",
     "superClasses" : [ "31" ]
   }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActiveImplant",
@@ -1289,7 +1289,7 @@
     "label" : {
       "IRI-based" : "ActiveImplant"
     },
-    "id" : "19",
+    "id" : "16",
     "superClasses" : [ "2" ]
   }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#High",
@@ -1375,7 +1375,7 @@
     "comment" : {
       "en" : "Represents a medical device that may be involved in incidents and associated risks."
     },
-    "id" : "12"
+    "id" : "18"
   }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass",
     "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
@@ -1419,15 +1419,6 @@
     "id" : "123",
     "superClasses" : [ "41" ]
   }, {
-    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Serious",
-    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "Serious"
-    },
-    "id" : "149",
-    "superClasses" : [ "148" ]
-  }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIII",
     "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
     "instances" : 0,
@@ -1448,14 +1439,14 @@
     "id" : "152",
     "superClasses" : [ "52" ]
   }, {
-    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Closed",
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Serious",
     "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "Closed"
+      "IRI-based" : "Serious"
     },
-    "id" : "116",
-    "superClasses" : [ "98" ]
+    "id" : "149",
+    "superClasses" : [ "148" ]
   }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Critical",
     "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
@@ -1476,6 +1467,15 @@
     } ],
     "id" : "150",
     "superClasses" : [ "148" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Closed",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Closed"
+    },
+    "id" : "115",
+    "superClasses" : [ "98" ]
   }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Low",
     "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
@@ -1584,7 +1584,7 @@
     "label" : {
       "IRI-based" : "SelfTestDevice"
     },
-    "id" : "18",
+    "id" : "15",
     "superClasses" : [ "2" ]
   }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Moderate",
@@ -1603,7 +1603,7 @@
     "id" : "7",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "11",
+    "id" : "17",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "22",
@@ -1834,11 +1834,11 @@
     "id" : "6",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "169",
-    "type" : "owl:datatypeProperty"
-  }, {
     "id" : "24",
     "type" : "owl:objectProperty"
+  }, {
+    "id" : "169",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "170",
     "type" : "rdfs:SubClassOf"
@@ -1957,7 +1957,7 @@
   }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isIvd",
     "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
-    "range" : "13",
+    "range" : "19",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -1982,12 +1982,12 @@
       "IRI-based" : "isIvd",
       "en" : "is In Vitro Diagnostic"
     },
-    "domain" : "12",
+    "domain" : "18",
     "comment" : {
       "en" : "Indicates whether a medical device is an in vitro diagnostic device."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "11"
+    "id" : "17"
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#topObjectProperty",
     "baseIri" : "http://www.w3.org/2002/07/owl",
@@ -2016,7 +2016,7 @@
       "en" : "description"
     },
     "domain" : "23",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "48"
   }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#correctiveActionTaken",
@@ -2056,7 +2056,7 @@
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice",
     "inverse" : "53",
     "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
-    "range" : "12",
+    "range" : "18",
     "annotations" : {
       "date" : [ {
         "identifier" : "date",
@@ -2116,7 +2116,7 @@
       "IRI-based" : "isDeviceOf",
       "en" : "is device of"
     },
-    "domain" : "12",
+    "domain" : "18",
     "comment" : {
       "en" : "Relates a device to the incident in which it is involved."
     },
@@ -2139,7 +2139,7 @@
       "en" : "has manufacturer"
     },
     "superproperty" : [ "22" ],
-    "domain" : "12",
+    "domain" : "18",
     "comment" : {
       "en" : "Relates a device to its manufacturer."
     },
@@ -2244,7 +2244,7 @@
     "comment" : {
       "en" : "Represents the name of an entity."
     },
-    "attributes" : [ "datatype", "external", "functional" ],
+    "attributes" : [ "external", "datatype", "functional" ],
     "id" : "71"
   }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#outcome",
@@ -2385,11 +2385,11 @@
       "en" : "email"
     },
     "domain" : "23",
-    "attributes" : [ "datatype", "external", "functional" ],
+    "attributes" : [ "external", "datatype", "functional" ],
     "id" : "84"
   }, {
     "range" : "2",
-    "domain" : "18",
+    "domain" : "15",
     "attributes" : [ "object", "anonymous" ],
     "id" : "85"
   }, {
@@ -2417,7 +2417,7 @@
     "comment" : {
       "en" : "Indicates the country associated with an entity."
     },
-    "attributes" : [ "datatype", "external", "functional" ],
+    "attributes" : [ "external", "datatype", "functional" ],
     "id" : "87"
   }, {
     "range" : "44",
@@ -2426,27 +2426,27 @@
     "id" : "88"
   }, {
     "range" : "2",
-    "domain" : "19",
+    "domain" : "16",
     "attributes" : [ "object", "anonymous" ],
     "id" : "89"
   }, {
     "range" : "2",
-    "domain" : "15",
+    "domain" : "12",
     "attributes" : [ "object", "anonymous" ],
     "id" : "90"
   }, {
     "range" : "2",
-    "domain" : "14",
+    "domain" : "11",
     "attributes" : [ "object", "anonymous" ],
     "id" : "91"
   }, {
     "range" : "2",
-    "domain" : "17",
+    "domain" : "14",
     "attributes" : [ "object", "anonymous" ],
     "id" : "92"
   }, {
     "range" : "2",
-    "domain" : "16",
+    "domain" : "13",
     "attributes" : [ "object", "anonymous" ],
     "id" : "93"
   }, {
@@ -2477,7 +2477,7 @@
       "IRI-based" : "udiDi",
       "en" : "UDI-DI"
     },
-    "domain" : "12",
+    "domain" : "18",
     "comment" : {
       "en" : "Unique Device Identifier - Device Identifier"
     },
@@ -2607,7 +2607,7 @@
     "comment" : {
       "en" : "Indicates the age of a person."
     },
-    "attributes" : [ "datatype", "external", "functional" ],
+    "attributes" : [ "external", "datatype", "functional" ],
     "id" : "112"
   }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable",
@@ -2637,7 +2637,7 @@
       "IRI-based" : "IsImplantable",
       "en" : "is implantable"
     },
-    "domain" : "12",
+    "domain" : "18",
     "comment" : {
       "en" : "Indicates whether a medical device is implantable."
     },
@@ -2660,7 +2660,7 @@
     "id" : "119"
   }, {
     "range" : "41",
-    "domain" : "115",
+    "domain" : "116",
     "attributes" : [ "object", "anonymous" ],
     "id" : "121"
   }, {
@@ -2699,7 +2699,7 @@
     "id" : "124"
   }, {
     "range" : "98",
-    "domain" : "116",
+    "domain" : "115",
     "attributes" : [ "object", "anonymous" ],
     "id" : "126"
   }, {
@@ -2737,28 +2737,28 @@
     "attributes" : [ "datatype" ],
     "id" : "128"
   }, {
-    "range" : "31",
-    "domain" : "105",
+    "range" : "105",
+    "domain" : "4",
     "attributes" : [ "object", "anonymous" ],
     "id" : "129"
   }, {
     "range" : "31",
-    "domain" : "34",
+    "domain" : "104",
     "attributes" : [ "object", "anonymous" ],
     "id" : "130"
   }, {
     "range" : "31",
-    "domain" : "30",
+    "domain" : "102",
     "attributes" : [ "object", "anonymous" ],
     "id" : "131"
   }, {
     "range" : "31",
-    "domain" : "102",
+    "domain" : "30",
     "attributes" : [ "object", "anonymous" ],
     "id" : "132"
   }, {
     "range" : "31",
-    "domain" : "104",
+    "domain" : "34",
     "attributes" : [ "object", "anonymous" ],
     "id" : "133"
   }, {
@@ -2768,12 +2768,12 @@
     "id" : "134"
   }, {
     "range" : "31",
-    "domain" : "99",
+    "domain" : "42",
     "attributes" : [ "object", "anonymous" ],
     "id" : "135"
   }, {
     "range" : "31",
-    "domain" : "96",
+    "domain" : "99",
     "attributes" : [ "object", "anonymous" ],
     "id" : "136"
   }, {
@@ -2783,7 +2783,7 @@
     "id" : "137"
   }, {
     "range" : "31",
-    "domain" : "42",
+    "domain" : "100",
     "attributes" : [ "object", "anonymous" ],
     "id" : "138"
   }, {
@@ -2866,8 +2866,8 @@
     "attributes" : [ "object", "anonymous" ],
     "id" : "141"
   }, {
-    "range" : "100",
-    "domain" : "4",
+    "range" : "31",
+    "domain" : "96",
     "attributes" : [ "object", "anonymous" ],
     "id" : "142"
   }, {
@@ -2946,7 +2946,7 @@
     "id" : "158"
   }, {
     "range" : "97",
-    "domain" : "116",
+    "domain" : "115",
     "attributes" : [ "object", "anonymous" ],
     "id" : "159"
   }, {
@@ -3060,7 +3060,7 @@
       "IRI-based" : "intendedPurpose",
       "en" : "intended purpose"
     },
-    "domain" : "12",
+    "domain" : "18",
     "comment" : {
       "en" : "Describes the intended purpose of a medical device."
     },
@@ -3116,40 +3116,6 @@
     "attributes" : [ "object" ],
     "id" : "6"
   }, {
-    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedSrn",
-    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
-    "range" : "20",
-    "annotations" : {
-      "date" : [ {
-        "identifier" : "date",
-        "language" : "undefined",
-        "value" : "2026-04-19T16:30:00",
-        "type" : "label"
-      } ],
-      "creator" : [ {
-        "identifier" : "creator",
-        "language" : "undefined",
-        "value" : "lorena.aranda",
-        "type" : "label"
-      } ],
-      "isDefinedBy" : [ {
-        "identifier" : "isDefinedBy",
-        "language" : "undefined",
-        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "eudamedSrn",
-      "en" : "EUDAMED Single Registration Number (SRN)"
-    },
-    "domain" : "54",
-    "comment" : {
-      "en" : "A EUDAMED Single Registration Number (SRN) is a unique identification number assigned to economic operators (manufacturers, authorized representatives, and importers) in the European Database on Medical Devices (EUDAMED)"
-    },
-    "attributes" : [ "datatype", "functional" ],
-    "id" : "169"
-  }, {
     "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasRisk",
     "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
     "range" : "125",
@@ -3184,6 +3150,40 @@
     },
     "attributes" : [ "object" ],
     "id" : "24"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedSrn",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "20",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "eudamedSrn",
+      "en" : "EUDAMED Single Registration Number (SRN)"
+    },
+    "domain" : "54",
+    "comment" : {
+      "en" : "A EUDAMED Single Registration Number (SRN) is a unique identification number assigned to economic operators (manufacturers, authorized representatives, and importers) in the European Database on Medical Devices (EUDAMED)"
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "169"
   }, {
     "range" : "52",
     "domain" : "152",
@@ -3232,7 +3232,7 @@
       "IRI-based" : "IsActive",
       "en" : "is active"
     },
-    "domain" : "12",
+    "domain" : "18",
     "comment" : {
       "en" : "Indicates whether a medical device is active."
     },
@@ -3310,7 +3310,7 @@
       "IRI-based" : "IsReusable",
       "en" : "is reusable"
     },
-    "domain" : "12",
+    "domain" : "18",
     "comment" : {
       "en" : "Indicates whether a medical device is reusable."
     },
