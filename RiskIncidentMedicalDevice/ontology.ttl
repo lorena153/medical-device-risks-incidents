@@ -1,0 +1,1069 @@
+@prefix : <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#> .
+
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology> rdf:type owl:Ontology ;
+                                                                                  owl:versionIRI <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology> ;
+                                                                                  <http://purl.org/dc/terms/title> "Risk and Incidents associated to Medical Devices"@en .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/elements/1.1/creator
+<http://purl.org/dc/elements/1.1/creator> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/date
+<http://purl.org/dc/elements/1.1/date> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> rdf:type owl:AnnotationProperty .
+
+
+###  http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled
+<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/1999/02/22-rdf-syntax-ns#sameAs
+rdf:sameAs rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Datatypes
+#################################################################
+
+###  http://www.w3.org/2001/XMLSchema#date
+xsd:date rdf:type rdfs:Datatype .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#affectedDeviceType
+:affectedDeviceType rdf:type owl:ObjectProperty ;
+                    rdfs:subPropertyOf owl:topObjectProperty ;
+                    rdfs:domain :Risk ;
+                    rdfs:range :DeviceType ;
+                    <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+                    <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+                    rdfs:comment "Relates a risk to the type of device it affects."@en ;
+                    rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+                    rdfs:label "affected device type"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCompetentAuthority
+:hasCompetentAuthority rdf:type owl:ObjectProperty ;
+                       rdfs:subPropertyOf owl:topObjectProperty ;
+                       rdfs:domain :Manufacturer ;
+                       rdfs:range :CompetentAuthority ;
+                       <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+                       <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+                       rdfs:comment "Relates an entity to the competent authority responsible for its regulation or oversight."@en ;
+                       rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+                       rdfs:label "has competent  authority"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCorrectiveAction
+:hasCorrectiveAction rdf:type owl:ObjectProperty ;
+                     owl:inverseOf :hasIncidentAssociated ;
+                     rdfs:domain :Incident ;
+                     rdfs:range :CorrectiveAction ;
+                     <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+                     <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+                     rdfs:comment "Relates an incident to the corrective actions taken in response to it."@en ;
+                     rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+                     rdfs:label "has corrective action"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice
+:hasDevice rdf:type owl:ObjectProperty ;
+           rdfs:subPropertyOf owl:topObjectProperty ;
+           owl:inverseOf :isDeviceOf ;
+           rdfs:domain :Incident ;
+           rdfs:range :Device ;
+           <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+           <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+           rdfs:comment "Relates a device to an incident it is involved in."@en ;
+           rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+           rdfs:label "has device"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated
+:hasIncidentAssociated rdf:type owl:ObjectProperty ;
+                       rdfs:subPropertyOf owl:topObjectProperty ;
+                       rdfs:domain :CorrectiveAction ;
+                       rdfs:range :Incident ;
+                       <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+                       rdfs:comment "Relates a corrective action to the incident it is associated with."@en ;
+                       rdfs:isDefinedBy "2026-04-19T16:30:00"^^xsd:dateTime ,
+                                        "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+                       rdfs:label "has incident associated"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasReportingEntity
+:hasReportingEntity rdf:type owl:ObjectProperty ;
+                    rdfs:subPropertyOf owl:topObjectProperty ;
+                    rdfs:domain :Incident ;
+                    rdfs:range :Manufacturer ;
+                    <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+                    <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+                    rdfs:comment "Relates an incident to the entity responsible for reporting it."@en ;
+                    rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+                    rdfs:label "has reporting entity"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasRisk
+:hasRisk rdf:type owl:ObjectProperty ;
+         rdfs:subPropertyOf owl:topObjectProperty ;
+         rdfs:domain :Incident ;
+         rdfs:range :Risk ;
+         <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+         <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+         rdfs:comment "Relates an incident to the risk associated with it."@en ;
+         rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+         rdfs:label "has risk"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isDeviceOf
+:isDeviceOf rdf:type owl:ObjectProperty ;
+            rdfs:domain :Device ;
+            rdfs:range :Incident ;
+            <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+            <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+            rdfs:comment "Relates a device to the incident in which it is involved."@en ;
+            rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+            rdfs:label "is device of"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#schema:manufacturer
+:schema:manufacturer rdf:type owl:ObjectProperty ;
+                     rdfs:subPropertyOf owl:topObjectProperty ;
+                     rdfs:domain :Device ;
+                     rdfs:range :Manufacturer ;
+                     rdfs:comment "Relates a device to its manufacturer."@en ;
+                     rdfs:isDefinedBy "http://schema.org/manufacturer" ;
+                     rdfs:label "has manufacturer"@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://schema.org/country
+<http://schema.org/country> rdf:type owl:DatatypeProperty ,
+                                     owl:FunctionalProperty ;
+                            rdfs:range xsd:string ;
+                            rdfs:comment "Indicates the country associated with an entity."@en ;
+                            rdfs:isDefinedBy "http://schema.org/Country" ;
+                            rdfs:label "country"@en .
+
+
+###  http://schema.org/description
+<http://schema.org/description> rdf:type owl:DatatypeProperty ;
+                                rdfs:range xsd:string ;
+                                rdfs:isDefinedBy "http://schema.org/description" ;
+                                rdfs:label "description"@en .
+
+
+###  http://schema.org/email
+<http://schema.org/email> rdf:type owl:DatatypeProperty ,
+                                   owl:FunctionalProperty ;
+                          rdfs:range xsd:string ;
+                          rdfs:isDefinedBy "http://schema.org/email" ;
+                          rdfs:label "email"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsActive
+:IsActive rdf:type owl:DatatypeProperty ,
+                   owl:FunctionalProperty ;
+          rdfs:domain :Device ;
+          rdfs:range xsd:boolean ;
+          <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+          <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+          rdfs:comment "Indicates whether a medical device is active."@en ;
+          rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+          rdfs:label "is active"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable
+:IsImplantable rdf:type owl:DatatypeProperty ,
+                        owl:FunctionalProperty ;
+               rdfs:domain :Device ;
+               rdfs:range xsd:boolean ;
+               <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+               <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+               rdfs:comment "Indicates whether a medical device is implantable."@en ;
+               rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+               rdfs:label "is implantable"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsReusable
+:IsReusable rdf:type owl:DatatypeProperty ,
+                     owl:FunctionalProperty ;
+            rdfs:domain :Device ;
+            rdfs:range xsd:boolean ;
+            <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+            <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+            rdfs:comment "Indicates whether a medical device is reusable."@en ;
+            rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology"@en ;
+            rdfs:label "is reusable"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#actionDate
+:actionDate rdf:type owl:DatatypeProperty ,
+                     owl:FunctionalProperty ;
+            rdfs:domain :CorrectiveAction ;
+            rdfs:range xsd:date ;
+            <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+            <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+            rdfs:comment "Represents the date when a corrective action is performed."@en ;
+            rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+            rdfs:label "action date"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#authorizationNumber
+:authorizationNumber rdf:type owl:DatatypeProperty ,
+                              owl:FunctionalProperty ;
+                     rdfs:domain :Manufacturer ;
+                     rdfs:range xsd:string ;
+                     <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+                     <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+                     rdfs:comment "Represents the authorization number assigned by a regulatory authority."@en ;
+                     rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+                     rdfs:label "authorization number"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#closureDate
+:closureDate rdf:type owl:DatatypeProperty ;
+             rdfs:domain :CorrectiveAction ;
+             rdfs:range xsd:date ;
+             <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+             <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+             rdfs:comment "Represents the date when an incident or corrective action is closed."@en ;
+             rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+             rdfs:label "closure date"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#correctiveActionTaken
+:correctiveActionTaken rdf:type owl:DatatypeProperty ,
+                                owl:FunctionalProperty ;
+                       rdfs:domain :Incident ;
+                       rdfs:range xsd:boolean ;
+                       <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+                       <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+                       rdfs:comment "Indicates whether a corrective action has been carried out."@en ;
+                       rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+                       rdfs:label "corrective action taken"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#countriesAffected
+:countriesAffected rdf:type owl:DatatypeProperty ;
+                   rdfs:domain :CorrectiveAction ;
+                   rdfs:range xsd:string ;
+                   <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+                   <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+                   rdfs:comment "Indicates the countries affected by an incident or corrective action."@en ;
+                   rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+                   rdfs:label "countries affected"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#detectionDate
+:detectionDate rdf:type owl:DatatypeProperty ,
+                        owl:FunctionalProperty ;
+               rdfs:domain :Incident ;
+               rdfs:range xsd:date ;
+               <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+               <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+               rdfs:comment "Represents the date when the incident was detected."@en ;
+               rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+               rdfs:label "detection date"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#devicesAffected
+:devicesAffected rdf:type owl:DatatypeProperty ,
+                          owl:FunctionalProperty ;
+                 rdfs:domain :CorrectiveAction ;
+                 rdfs:range xsd:integer ;
+                 <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+                 <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:date ;
+                 rdfs:comment "Specifies the medical devices impacted by a corrective action."@en ;
+                 rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+                 rdfs:label "deviced affected"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedFscaRef
+:eudamedFscaRef rdf:type owl:DatatypeProperty ,
+                         owl:FunctionalProperty ;
+                rdfs:domain :CorrectiveAction ;
+                rdfs:range xsd:string ;
+                <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+                <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+                rdfs:comment "Unique identifier used to track safety-related actions taken by a manufacturer regarding medical devices on the market."@en ;
+                rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+                rdfs:label "Field Safety Corrective Action Reference"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedIncidentRef
+:eudamedIncidentRef rdf:type owl:DatatypeProperty ,
+                             owl:FunctionalProperty ;
+                    rdfs:domain :Incident ;
+                    rdfs:range xsd:string ;
+                    <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+                    <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+                    rdfs:comment "A unique identification number used for reporting serious incidents involving medical devices"@en ;
+                    rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+                    rdfs:label "Incident Reference"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedSrn
+:eudamedSrn rdf:type owl:DatatypeProperty ,
+                     owl:FunctionalProperty ;
+            rdfs:domain :Manufacturer ;
+            rdfs:range xsd:string ;
+            <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+            <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+            rdfs:comment "A EUDAMED Single Registration Number (SRN) is a unique identification number assigned to economic operators (manufacturers, authorized representatives, and importers) in the European Database on Medical Devices (EUDAMED)"@en ;
+            rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+            rdfs:label "EUDAMED Single Registration Number (SRN)"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eventDate
+:eventDate rdf:type owl:DatatypeProperty ,
+                    owl:FunctionalProperty ;
+           rdfs:domain :Incident ;
+           rdfs:range xsd:date ;
+           <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+           <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+           rdfs:comment "Represents the date when the incident occurred."@en ;
+           rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+           rdfs:label "event date"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#imdrfCode
+:imdrfCode rdf:type owl:DatatypeProperty ,
+                    owl:FunctionalProperty ;
+           rdfs:domain :Risk ;
+           rdfs:range xsd:string ;
+           <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+           <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+           rdfs:comment "Standardized alphanumeric identifier used to categorize and describe the details of an incident or corrective action"@en ;
+           rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+           rdfs:label "International Medical Device Regulators Forum"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#intendedPurpose
+:intendedPurpose rdf:type owl:DatatypeProperty ,
+                          owl:FunctionalProperty ;
+                 rdfs:domain :Device ;
+                 rdfs:range xsd:string ;
+                 <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+                 <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+                 rdfs:comment "Describes the intended purpose of a medical device."@en ;
+                 rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+                 rdfs:label "intended purpose"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isIvd
+:isIvd rdf:type owl:DatatypeProperty ,
+                owl:FunctionalProperty ;
+       rdfs:domain :Device ;
+       rdfs:range xsd:boolean ;
+       <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+       <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+       rdfs:comment "Indicates whether a medical device is an in vitro diagnostic device."@en ;
+       rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+       rdfs:label "is In Vitro Diagnostic"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#outcome
+:outcome rdf:type owl:DatatypeProperty ,
+                  owl:FunctionalProperty ;
+         rdfs:domain :Incident ;
+         rdfs:range xsd:string ;
+         <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+         <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+         rdfs:comment "Represents the outcome or result of an incident."@en ;
+         rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+         rdfs:label "outcome"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#patienSex
+:patienSex rdf:type owl:DatatypeProperty ,
+                    owl:FunctionalProperty ;
+           rdfs:domain :Incident ;
+           rdfs:range xsd:string ;
+           <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+           <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+           rdfs:comment "Indicates the sex of the patient involved in an incident."@en ;
+           rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+           rdfs:label "patient sex"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#reportDate
+:reportDate rdf:type owl:DatatypeProperty ,
+                     owl:FunctionalProperty ;
+            rdfs:domain :Incident ;
+            rdfs:range xsd:date ;
+            <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+            <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+            rdfs:comment "Represents the date when an incident or corrective action is reported."@en ;
+            rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+            rdfs:label "report date"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#scope
+:scope rdf:type owl:DatatypeProperty ;
+       rdfs:domain :CorrectiveAction ;
+       rdfs:range xsd:string ;
+       <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+       <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+       rdfs:comment "Represents the scope or extent of a corrective action."@en ;
+       rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+       rdfs:label "scope"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#udiDi
+:udiDi rdf:type owl:DatatypeProperty ,
+                owl:FunctionalProperty ;
+       rdfs:domain :Device ;
+       rdfs:range xsd:string ;
+       <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+       <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+       rdfs:comment "Unique Device Identifier - Device Identifier"@en ;
+       rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+       rdfs:label "UDI-DI"@en .
+
+
+###  http://xmlns.com/foaf/0.1/age
+<http://xmlns.com/foaf/0.1/age> rdf:type owl:DatatypeProperty ,
+                                         owl:FunctionalProperty ;
+                                rdfs:range xsd:integer ;
+                                rdfs:comment "Indicates the age of a person."@en ;
+                                rdfs:isDefinedBy "http://xmlns.com/foaf/0.1/age" ;
+                                rdfs:label "person age"@en .
+
+
+###  http://xmlns.com/foaf/0.1/name
+<http://xmlns.com/foaf/0.1/name> rdf:type owl:DatatypeProperty ,
+                                          owl:FunctionalProperty ;
+                                 rdfs:range xsd:string ;
+                                 rdfs:comment "Represents the name of an entity."@en ;
+                                 rdfs:isDefinedBy "http://xmlns.com/foaf/0.1/" ;
+                                 rdfs:label "name"@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://schema.org/Event
+<http://schema.org/Event> rdf:type owl:Class .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType
+:ActionType rdf:type owl:Class ;
+            <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+            <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00" ;
+            rdfs:comment "Type of the corrective action taked"@en ;
+            rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+            rdfs:label "Action Type"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActiveDevice
+:ActiveDevice rdf:type owl:Class ;
+              rdfs:subClassOf :DeviceType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActiveImplant
+:ActiveImplant rdf:type owl:Class ;
+               rdfs:subClassOf :DeviceType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassI
+:ClassI rdf:type owl:Class ;
+        rdfs:subClassOf :RiskClass .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIII
+:ClassIII rdf:type owl:Class ;
+          rdfs:subClassOf :RiskClass .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIIa
+:ClassIIa rdf:type owl:Class ;
+          rdfs:subClassOf :RiskClass .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIIb
+:ClassIIb rdf:type owl:Class ;
+          rdfs:subClassOf :RiskClass .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Closed
+:Closed rdf:type owl:Class ;
+        rdfs:subClassOf :Status ;
+        owl:disjointWith :Open .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CompetentAuthority
+:CompetentAuthority rdf:type owl:Class ;
+                    <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+                    <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+                    rdfs:comment "Represents the regulatory authority responsible for overseeing medical devices and related incidents."@en ;
+                    rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+                    rdfs:label "Compentent Authority"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ContaminationRisk
+:ContaminationRisk rdf:type owl:Class ;
+                   rdfs:subClassOf :RiskType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction
+:CorrectiveAction rdf:type owl:Class ;
+                  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                    owl:onProperty :hasIncidentAssociated ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onClass :Incident
+                                  ] ;
+                  <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+                  <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+                  rdfs:comment "Represents an action taken to correct or prevent issues related to a medical device or incident."@en ;
+                  rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+                  rdfs:label "Corrective Action"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Critical
+:Critical rdf:type owl:Class ;
+          rdfs:subClassOf :Severity .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CybersecurityRisk
+:CybersecurityRisk rdf:type owl:Class ;
+                   rdfs:subClassOf :RiskType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device
+:Device rdf:type owl:Class ;
+        rdfs:subClassOf [ rdf:type owl:Restriction ;
+                          owl:onProperty :schema:manufacturer ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onClass :Manufacturer
+                        ] ;
+        <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+        <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+        rdfs:comment "Represents a medical device that may be involved in incidents and associated risks."@en ;
+        rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+        rdfs:label "Device"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceFailure
+:DeviceFailure rdf:type owl:Class ;
+               rdfs:subClassOf :RiskCategory .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DevicePerformance
+:DevicePerformance rdf:type owl:Class ;
+                   rdfs:subClassOf :RiskCategory .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceSafety
+:DeviceSafety rdf:type owl:Class ;
+              rdfs:subClassOf :RiskCategory .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType
+:DeviceType rdf:type owl:Class ;
+            <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+            <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+            rdfs:comment "Represents the type or category of a medical device based on its characteristics or intended use."@en ;
+            rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+            rdfs:label "Device Type"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DiagnosticError
+:DiagnosticError rdf:type owl:Class ;
+                 rdfs:subClassOf :RiskCategory .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DiagnosticRisk
+:DiagnosticRisk rdf:type owl:Class ;
+                rdfs:subClassOf :RiskType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#High
+:High rdf:type owl:Class ;
+      rdfs:subClassOf :Probability .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IVDR
+:IVDR rdf:type owl:Class ;
+      rdfs:subClassOf :RegulatoryFramework .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ImplantableActiveDevice
+:ImplantableActiveDevice rdf:type owl:Class ;
+                         rdfs:subClassOf :DeviceType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ImplantableDevice
+:ImplantableDevice rdf:type owl:Class ;
+                   rdfs:subClassOf :DeviceType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InSituCorrection
+:InSituCorrection rdf:type owl:Class ;
+                  rdfs:subClassOf :ActionType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InVitroDiagnosticDevice
+:InVitroDiagnosticDevice rdf:type owl:Class ;
+                         rdfs:subClassOf :DeviceType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident
+:Incident rdf:type owl:Class ;
+          rdfs:subClassOf <http://schema.org/Event> ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :hasDevice ;
+                            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                            owl:onClass :Device
+                          ] ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :hasRisk ;
+                            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                            owl:onClass :Risk
+                          ] ;
+          <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+          <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+          rdfs:comment "Represents an event or occurrence involving a medical device that may lead to or result from a risk."@en ;
+          rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+          rdfs:label "Incident"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IncidentType
+:IncidentType rdf:type owl:Class ;
+              <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+              <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+              rdfs:comment "Represents the classification of an incident based on its nature or severity."@en ;
+              rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+              rdfs:label "Incident Type"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InfectionRisk
+:InfectionRisk rdf:type owl:Class ;
+               rdfs:subClassOf :RiskType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InjuryRisk
+:InjuryRisk rdf:type owl:Class ;
+            rdfs:subClassOf :RiskType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InterferenceRisk
+:InterferenceRisk rdf:type owl:Class ;
+                  rdfs:subClassOf :RiskType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Low
+:Low rdf:type owl:Class ;
+     rdfs:subClassOf :Probability .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MDR
+:MDR rdf:type owl:Class ;
+     rdfs:subClassOf :RegulatoryFramework .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MalfunctionRisk
+:MalfunctionRisk rdf:type owl:Class ;
+                 rdfs:subClassOf :RiskType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer
+:Manufacturer rdf:type owl:Class ;
+              rdfs:subClassOf <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology/foaf:Organization> ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :hasCompetentAuthority ;
+                                owl:someValuesFrom :CompetentAuthority
+                              ] ;
+              <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+              <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+              rdfs:comment "Represents the organization responsible for manufacturing a medical device."@en ;
+              rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+              rdfs:label "Manufacturer"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MaterialRisk
+:MaterialRisk rdf:type owl:Class ;
+              rdfs:subClassOf :RiskType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Medium
+:Medium rdf:type owl:Class ;
+        rdfs:subClassOf :Probability .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Moderate
+:Moderate rdf:type owl:Class ;
+          rdfs:subClassOf :Severity .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#NearMissIncident
+:NearMissIncident rdf:type owl:Class ;
+                  rdfs:subClassOf :IncidentType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Open
+:Open rdf:type owl:Class ;
+      rdfs:subClassOf :Status .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#PatientHarm
+:PatientHarm rdf:type owl:Class ;
+             rdfs:subClassOf :RiskCategory .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Probability
+:Probability rdf:type owl:Class ;
+             <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+             <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+             rdfs:comment "Represents the likelihood of occurrence of a risk associated with a medical device."@en ;
+             rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+             rdfs:label "Risk Probability"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ProductQuality
+:ProductQuality rdf:type owl:Class ;
+                rdfs:subClassOf :RiskCategory .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RadiationRisk
+:RadiationRisk rdf:type owl:Class ;
+               rdfs:subClassOf :RiskType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Recall
+:Recall rdf:type owl:Class ;
+        rdfs:subClassOf :ActionType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RegulatoryFramework
+:RegulatoryFramework rdf:type owl:Class ;
+                     <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+                     rdfs:comment "Represents the set of regulations and standards governing medical devices and related incidents."@en ;
+                     rdfs:isDefinedBy "2026-04-19T16:30:00"^^xsd:dateTime ,
+                                      "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+                     rdfs:label "Regulatory Framework"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk
+:Risk rdf:type owl:Class ;
+      <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+      <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+      rdfs:comment "Represents a potential hazard or issue associated with a medical device that may lead to an incident."@en ;
+      rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisks/Ontology" ;
+      rdfs:label "Risk"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory
+:RiskCategory rdf:type owl:Class ;
+              <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+              <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+              rdfs:comment "Represents a high-level category used to classify risks associated with medical devices."@en ;
+              rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+              rdfs:label "Risk Category"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass
+:RiskClass rdf:type owl:Class ;
+           <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+           <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+           rdfs:comment "Represents the regulatory risk classification of a medical device according to its potential risk level."@en ;
+           rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+           rdfs:label "Risk Class"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType
+:RiskType rdf:type owl:Class ;
+          <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+          <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+          rdfs:comment "Represents a specific type of risk associated with a medical device."@en ;
+          rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+          rdfs:label "Risk Type"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SafetyAlert
+:SafetyAlert rdf:type owl:Class ;
+             rdfs:subClassOf :ActionType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SelfTestDevice
+:SelfTestDevice rdf:type owl:Class ;
+                rdfs:subClassOf :DeviceType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Serious
+:Serious rdf:type owl:Class ;
+         rdfs:subClassOf :Severity .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SeriousIncident
+:SeriousIncident rdf:type owl:Class ;
+                 rdfs:subClassOf :IncidentType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Severity
+:Severity rdf:type owl:Class ;
+          <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+          <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+          rdfs:comment "Represents the level of severity of a risk associated with a medical device."@en ;
+          rdfs:isDefinedBy "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+          rdfs:label "Risk Severity"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SingleUseDevice
+:SingleUseDevice rdf:type owl:Class ;
+                 rdfs:subClassOf :DeviceType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SoftwareRisk
+:SoftwareRisk rdf:type owl:Class ;
+              rdfs:subClassOf :RiskType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Status
+:Status rdf:type owl:Class ;
+        <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" ;
+        <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^xsd:dateTime ;
+        rdfs:comment "Represents the current state or status of an entity, such as an incident or corrective action."@en ;
+        rdfs:isDefinedBy "htthttp://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" ;
+        rdfs:label "Corrective Action Status"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#UserNotice
+:UserNotice rdf:type owl:Class ;
+            rdfs:subClassOf :ActionType .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology/foaf:Organization
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology/foaf:Organization> rdf:type owl:Class .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001
+:CorrectiveAction_FSCA-001 rdf:type owl:NamedIndividual ,
+                                    :CorrectiveAction ,
+                                    :Open ,
+                                    :SafetyAlert ;
+                           :hasIncidentAssociated :Incident_INC-001 ;
+                           <http://schema.org/description> "Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0 - 3.0" ;
+                           :actionDate "2024-02-01"^^xsd:date ;
+                           :countriesAffected "EU-wide" ;
+                           :devicesAffected 850 ;
+                           :eudamedFscaRef "EU-FSCA-2024-000001" ;
+                           :scope "All HeartMate 3 LVAD units implanted since 2020" ;
+                           rdfs:comment "Corrective action taken with ID FSCA-001"@en ;
+                           rdfs:label "correctiva action"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001
+:Device_DEV-001 rdf:type owl:NamedIndividual ,
+                         :ClassIII ,
+                         :Device ,
+                         :ImplantableActiveDevice ,
+                         :MDR ;
+                :schema:manufacturer :Manufacturer_MAN-001 ;
+                :IsActive "true"^^xsd:boolean ;
+                :IsImplantable "true"^^xsd:boolean ;
+                :IsReusable "false"^^xsd:boolean ;
+                :intendedPurpose "Ventricular assist device for end-stage heart failure" ;
+                :isIvd "false"^^xsd:boolean ;
+                :udiDi "(01)00380740009095" ;
+                <http://xmlns.com/foaf/0.1/name> "HeartMate 3 LVAD" ;
+                rdfs:comment "Device involved in incident with ID DEV-001"@en ;
+                rdfs:label "device"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001
+:Incident_INC-001 rdf:type owl:NamedIndividual ,
+                           :Incident ,
+                           :SeriousIncident ;
+                  :hasDevice :Device_DEV-001 ;
+                  :hasReportingEntity :Manufacturer_MAN-001 ;
+                  :hasRisk :Risk_RSK-003 ;
+                  <http://schema.org/country> "Germany" ;
+                  <http://schema.org/description> "Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocaridography." ;
+                  :correctiveActionTaken "true"^^xsd:boolean ;
+                  :detectionDate "2024-01-10"^^xsd:date ;
+                  :eudamedIncidentRef "EU-INC-2024-000001" ;
+                  :eventDate "2024-01-08"^^xsd:date ;
+                  :outcome "Serious patient injury - embolic stroke" ;
+                  :patienSex "Male" ;
+                  :reportDate "2021-01-15"^^xsd:date ;
+                  <http://xmlns.com/foaf/0.1/age> 58 ;
+                  rdfs:comment "Medical incident with ID INC-001"@en ;
+                  rdfs:label "incident"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001
+:Manufacturer_MAN-001 rdf:type owl:NamedIndividual ,
+                               :Manufacturer ;
+                      :hasCompetentAuthority <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Health_Products_Regulatory_Authority_(HPRA)> ;
+                      <http://schema.org/country> "Ireland" ;
+                      <http://schema.org/email> "regulatory@medtronic.com" ;
+                      :authorizationNumber "IE/2017/001234" ;
+                      :eudamedSrn "SRN-IE-MED-0001" ;
+                      <http://xmlns.com/foaf/0.1/name> "Medtronic plc" ;
+                      rdf:sameAs "https://dbpedia.org/page/Medtronic" ;
+                      rdfs:comment "Manufacturer of the device implicated in incident with ID MAN-001"@en ;
+                      rdfs:label "manufacturer"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003
+:Risk_RSK-003 rdf:type owl:NamedIndividual ,
+                       :Critical ,
+                       :InjuryRisk ,
+                       :Low ,
+                       :PatientHarm ,
+                       :Risk ;
+              :affectedDeviceType :Device_DEV-001 ;
+              <http://schema.org/description> "Thrombus formation on device surface causing embolic events" ;
+              :imdrfCode "A0201" ;
+              <http://xmlns.com/foaf/0.1/name> "Thrombosis - device-related" ;
+              rdfs:comment "Risk associated to incident with ID RSK-003"@en ;
+              rdfs:label "risk"@en .
+
+
+###  http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Health_Products_Regulatory_Authority_(HPRA)
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Health_Products_Regulatory_Authority_(HPRA)> rdf:type owl:NamedIndividual ,
+                                                                                                                                      :CompetentAuthority ;
+                                                                                                                             rdfs:comment "Regulatory framework"@en ;
+                                                                                                                             rdfs:label "HPRA"@en .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :ClassI
+                :ClassIII
+                :ClassIIa
+                :ClassIIb
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :Critical
+                :Moderate
+                :Serious
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :High
+                :Low
+                :Medium
+              )
+] .
+
+
+#################################################################
+#    Rules
+#################################################################
+
+<http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/a> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+<http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "ClosedCorrectiveAction" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#propertyPredicate> :closureDate ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/a> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :Closed ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/a>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "isActive" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#propertyPredicate> :IsActive ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> "true"^^xsd:boolean
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> :IsImplantable ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> "false"^^xsd:boolean
+                                                                ] ;
+                                                      rdf:rest rdf:nil
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :ActiveDevice ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "IsImplantableAndActive" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#propertyPredicate> :IsImplantable ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> "true"^^xsd:boolean
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> :IsActive ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> "true"^^xsd:boolean
+                                                                ] ;
+                                                      rdf:rest rdf:nil
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :ImplantableActiveDevice ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+###  Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

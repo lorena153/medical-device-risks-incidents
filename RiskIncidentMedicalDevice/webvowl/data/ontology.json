@@ -1,0 +1,3379 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "en", "undefined" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://schema.org", "http://www.w3.org/2002/07/owl", "http://www.w3.org/2000/01/rdf-schema", "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology", "http://www.w3.org/2001/XMLSchema", "http://xmlns.com/foaf/0.1" ],
+    "title" : {
+      "en" : "Risk and Incidents associated to Medical Devices"
+    },
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "other" : {
+      "title" : [ {
+        "identifier" : "title",
+        "language" : "en",
+        "value" : "Risk and Incidents associated to Medical Devices",
+        "type" : "label"
+      } ]
+    }
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "0",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "9",
+    "type" : "owl:Class"
+  }, {
+    "id" : "2",
+    "type" : "owl:Class"
+  }, {
+    "id" : "15",
+    "type" : "owl:Class"
+  }, {
+    "id" : "20",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "21",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "30",
+    "type" : "owl:Class"
+  }, {
+    "id" : "8",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "32",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "33",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "34",
+    "type" : "owl:Class"
+  }, {
+    "id" : "35",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "36",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "37",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "38",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "39",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "40",
+    "type" : "owl:Class"
+  }, {
+    "id" : "42",
+    "type" : "owl:Class"
+  }, {
+    "id" : "43",
+    "type" : "owl:Class"
+  }, {
+    "id" : "44",
+    "type" : "owl:Class"
+  }, {
+    "id" : "51",
+    "type" : "owl:Class"
+  }, {
+    "id" : "55",
+    "type" : "owl:Class"
+  }, {
+    "id" : "58",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "59",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "60",
+    "type" : "owl:Class"
+  }, {
+    "id" : "61",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "54",
+    "type" : "owl:Class"
+  }, {
+    "id" : "62",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "66",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "49",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "46",
+    "type" : "owl:Class"
+  }, {
+    "id" : "5",
+    "type" : "owl:Class"
+  }, {
+    "id" : "10",
+    "type" : "owl:Class"
+  }, {
+    "id" : "80",
+    "type" : "owl:Class"
+  }, {
+    "id" : "82",
+    "type" : "owl:Class"
+  }, {
+    "id" : "96",
+    "type" : "owl:Class"
+  }, {
+    "id" : "23",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "72",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "97",
+    "type" : "owl:Class"
+  }, {
+    "id" : "47",
+    "type" : "owl:Class"
+  }, {
+    "id" : "99",
+    "type" : "owl:Class"
+  }, {
+    "id" : "100",
+    "type" : "owl:Class"
+  }, {
+    "id" : "31",
+    "type" : "owl:Class"
+  }, {
+    "id" : "106",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "108",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "109",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "17",
+    "type" : "owl:Class"
+  }, {
+    "id" : "95",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "110",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "111",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "113",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "56",
+    "type" : "owl:Class"
+  }, {
+    "id" : "74",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "57",
+    "type" : "owl:Class"
+  }, {
+    "id" : "13",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "115",
+    "type" : "owl:Class"
+  }, {
+    "id" : "98",
+    "type" : "owl:Class"
+  }, {
+    "id" : "45",
+    "type" : "owl:Class"
+  }, {
+    "id" : "41",
+    "type" : "owl:Class"
+  }, {
+    "id" : "64",
+    "type" : "owl:Class"
+  }, {
+    "id" : "105",
+    "type" : "owl:Class"
+  }, {
+    "id" : "127",
+    "type" : "owl:Class"
+  }, {
+    "id" : "4",
+    "type" : "owl:Class"
+  }, {
+    "id" : "104",
+    "type" : "owl:Class"
+  }, {
+    "id" : "81",
+    "type" : "owl:Class"
+  }, {
+    "id" : "14",
+    "type" : "owl:Class"
+  }, {
+    "id" : "122",
+    "type" : "owl:Class"
+  }, {
+    "id" : "102",
+    "type" : "owl:Class"
+  }, {
+    "id" : "101",
+    "type" : "owl:Class"
+  }, {
+    "id" : "16",
+    "type" : "owl:Class"
+  }, {
+    "id" : "103",
+    "type" : "owl:Class"
+  }, {
+    "id" : "19",
+    "type" : "owl:Class"
+  }, {
+    "id" : "68",
+    "type" : "owl:Class"
+  }, {
+    "id" : "148",
+    "type" : "owl:Class"
+  }, {
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "52",
+    "type" : "owl:Class"
+  }, {
+    "id" : "123",
+    "type" : "owl:Class"
+  }, {
+    "id" : "149",
+    "type" : "owl:Class"
+  }, {
+    "id" : "152",
+    "type" : "owl:Class"
+  }, {
+    "id" : "116",
+    "type" : "owl:Class"
+  }, {
+    "id" : "150",
+    "type" : "owl:Class"
+  }, {
+    "id" : "69",
+    "type" : "owl:Class"
+  }, {
+    "id" : "120",
+    "type" : "owl:Class"
+  }, {
+    "id" : "153",
+    "type" : "owl:Class"
+  }, {
+    "id" : "154",
+    "type" : "owl:Class"
+  }, {
+    "id" : "125",
+    "type" : "owl:Class"
+  }, {
+    "id" : "18",
+    "type" : "owl:Class"
+  }, {
+    "id" : "151",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "0",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SingleUseDevice",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SingleUseDevice"
+    },
+    "id" : "1",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Medium",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Medium"
+    },
+    "id" : "9",
+    "superClasses" : [ "10" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "DeviceType",
+      "en" : "Device Type"
+    },
+    "subClasses" : [ "14", "15", "16", "17", "1", "18", "19" ],
+    "comment" : {
+      "en" : "Represents the type or category of a medical device based on its characteristics or intended use."
+    },
+    "id" : "2"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InVitroDiagnosticDevice",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InVitroDiagnosticDevice"
+    },
+    "id" : "15",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "20",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "21",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MalfunctionRisk",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MalfunctionRisk"
+    },
+    "id" : "30",
+    "superClasses" : [ "31" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "8",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "32",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "33",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InterferenceRisk",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InterferenceRisk"
+    },
+    "id" : "34",
+    "superClasses" : [ "31" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "35",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "36",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "37",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "38",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "39",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceSafety",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DeviceSafety"
+    },
+    "id" : "40",
+    "superClasses" : [ "41" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CybersecurityRisk",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CybersecurityRisk"
+    },
+    "id" : "42",
+    "superClasses" : [ "31" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InSituCorrection",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InSituCorrection"
+    },
+    "id" : "43",
+    "superClasses" : [ "44" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "ActionType",
+      "en" : "Action Type"
+    },
+    "subClasses" : [ "45", "43", "46", "47" ],
+    "comment" : {
+      "en" : "Type of the corrective action taked"
+    },
+    "id" : "44"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassI",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassI"
+    },
+    "id" : "51",
+    "superClasses" : [ "52" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RegulatoryFramework",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "annotations" : {
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      }, {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "RegulatoryFramework",
+      "en" : "Regulatory Framework"
+    },
+    "subClasses" : [ "56", "57" ],
+    "comment" : {
+      "en" : "Represents the set of regulations and standards governing medical devices and related incidents."
+    },
+    "id" : "55"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "58",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "59",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology/foaf:Organization",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "foaf:Organization"
+    },
+    "subClasses" : [ "54" ],
+    "attributes" : [ "external" ],
+    "id" : "60"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "61",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Manufacturer",
+      "en" : "Manufacturer"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001",
+      "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+      "annotations" : {
+        "sameAs" : [ {
+          "identifier" : "sameAs",
+          "language" : "undefined",
+          "value" : "https://dbpedia.org/page/Medtronic",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "en" : "Manufacturer of the device implicated in incident with ID MAN-001"
+      },
+      "labels" : {
+        "IRI-based" : "Manufacturer_MAN-001",
+        "en" : "manufacturer"
+      }
+    } ],
+    "comment" : {
+      "en" : "Represents the organization responsible for manufacturing a medical device."
+    },
+    "id" : "54",
+    "superClasses" : [ "60" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "62",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "66",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "49",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Recall",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Recall"
+    },
+    "id" : "46",
+    "superClasses" : [ "44" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "CorrectiveAction",
+      "en" : "Corrective Action"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001",
+      "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+      "comment" : {
+        "en" : "Corrective action taken with ID FSCA-001"
+      },
+      "labels" : {
+        "IRI-based" : "CorrectiveAction_FSCA-001",
+        "en" : "correctiva action"
+      }
+    } ],
+    "comment" : {
+      "en" : "Represents an action taken to correct or prevent issues related to a medical device or incident."
+    },
+    "id" : "5"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Probability",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Probability",
+      "en" : "Risk Probability"
+    },
+    "subClasses" : [ "68", "9", "69" ],
+    "comment" : {
+      "en" : "Represents the likelihood of occurrence of a risk associated with a medical device."
+    },
+    "id" : "10"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SeriousIncident",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SeriousIncident"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001",
+      "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+      "comment" : {
+        "en" : "Medical incident with ID INC-001"
+      },
+      "labels" : {
+        "IRI-based" : "Incident_INC-001",
+        "en" : "incident"
+      }
+    } ],
+    "id" : "80",
+    "superClasses" : [ "81" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DevicePerformance",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DevicePerformance"
+    },
+    "id" : "82",
+    "superClasses" : [ "41" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DiagnosticRisk",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DiagnosticRisk"
+    },
+    "id" : "96",
+    "superClasses" : [ "31" ]
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "23",
+    "label" : {
+      "undefined" : "Thing"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "72",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Open",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Open"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001",
+      "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+      "comment" : {
+        "en" : "Corrective action taken with ID FSCA-001"
+      },
+      "labels" : {
+        "IRI-based" : "CorrectiveAction_FSCA-001",
+        "en" : "correctiva action"
+      }
+    } ],
+    "id" : "97",
+    "superClasses" : [ "98" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#UserNotice",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "UserNotice"
+    },
+    "id" : "47",
+    "superClasses" : [ "44" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RadiationRisk",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RadiationRisk"
+    },
+    "id" : "99",
+    "superClasses" : [ "31" ]
+  }, {
+    "iri" : "http://schema.org/Event",
+    "baseIri" : "http://schema.org",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Event"
+    },
+    "subClasses" : [ "4" ],
+    "attributes" : [ "external" ],
+    "id" : "100"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "RiskType",
+      "en" : "Risk Type"
+    },
+    "subClasses" : [ "96", "99", "42", "101", "102", "30", "103", "104", "34", "105" ],
+    "comment" : {
+      "en" : "Represents a specific type of risk associated with a medical device."
+    },
+    "id" : "31"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "106",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "108",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "109",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ImplantableDevice",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ImplantableDevice"
+    },
+    "id" : "17",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "95",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "110",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "111",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "113",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MDR",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MDR"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001",
+      "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+      "comment" : {
+        "en" : "Device involved in incident with ID DEV-001"
+      },
+      "labels" : {
+        "IRI-based" : "Device_DEV-001",
+        "en" : "device"
+      }
+    } ],
+    "id" : "56",
+    "superClasses" : [ "55" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "74",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IVDR",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "IVDR"
+    },
+    "id" : "57",
+    "superClasses" : [ "55" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "13",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DiagnosticError",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DiagnosticError"
+    },
+    "id" : "115",
+    "superClasses" : [ "41" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Status",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "htthttp://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Status",
+      "en" : "Corrective Action Status"
+    },
+    "subClasses" : [ "116", "97" ],
+    "comment" : {
+      "en" : "Represents the current state or status of an entity, such as an incident or corrective action."
+    },
+    "id" : "98"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SafetyAlert",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SafetyAlert"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001",
+      "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+      "comment" : {
+        "en" : "Corrective action taken with ID FSCA-001"
+      },
+      "labels" : {
+        "IRI-based" : "CorrectiveAction_FSCA-001",
+        "en" : "correctiva action"
+      }
+    } ],
+    "id" : "45",
+    "superClasses" : [ "44" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "RiskCategory",
+      "en" : "Risk Category"
+    },
+    "subClasses" : [ "40", "115", "120", "122", "82", "123" ],
+    "comment" : {
+      "en" : "Represents a high-level category used to classify risks associated with medical devices."
+    },
+    "id" : "41"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CompetentAuthority",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "CompetentAuthority",
+      "en" : "Compentent Authority"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Health_Products_Regulatory_Authority_(HPRA)",
+      "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+      "comment" : {
+        "en" : "Regulatory framework"
+      },
+      "labels" : {
+        "IRI-based" : "Health_Products_Regulatory_Authority_(HPRA)",
+        "en" : "HPRA"
+      }
+    } ],
+    "comment" : {
+      "en" : "Represents the regulatory authority responsible for overseeing medical devices and related incidents."
+    },
+    "id" : "64"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InjuryRisk",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InjuryRisk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003",
+      "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+      "comment" : {
+        "en" : "Risk associated to incident with ID RSK-003"
+      },
+      "labels" : {
+        "IRI-based" : "Risk_RSK-003",
+        "en" : "risk"
+      }
+    } ],
+    "id" : "105",
+    "superClasses" : [ "31" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#NearMissIncident",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "NearMissIncident"
+    },
+    "id" : "127",
+    "superClasses" : [ "81" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Incident",
+      "en" : "Incident"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001",
+      "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+      "comment" : {
+        "en" : "Medical incident with ID INC-001"
+      },
+      "labels" : {
+        "IRI-based" : "Incident_INC-001",
+        "en" : "incident"
+      }
+    } ],
+    "comment" : {
+      "en" : "Represents an event or occurrence involving a medical device that may lead to or result from a risk."
+    },
+    "id" : "4",
+    "superClasses" : [ "100" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InfectionRisk",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InfectionRisk"
+    },
+    "id" : "104",
+    "superClasses" : [ "31" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IncidentType",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "IncidentType",
+      "en" : "Incident Type"
+    },
+    "subClasses" : [ "127", "80" ],
+    "comment" : {
+      "en" : "Represents the classification of an incident based on its nature or severity."
+    },
+    "id" : "81"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ImplantableActiveDevice",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ImplantableActiveDevice"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001",
+      "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+      "comment" : {
+        "en" : "Device involved in incident with ID DEV-001"
+      },
+      "labels" : {
+        "IRI-based" : "Device_DEV-001",
+        "en" : "device"
+      }
+    } ],
+    "id" : "14",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceFailure",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DeviceFailure"
+    },
+    "id" : "122",
+    "superClasses" : [ "41" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MaterialRisk",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MaterialRisk"
+    },
+    "id" : "102",
+    "superClasses" : [ "31" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ContaminationRisk",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ContaminationRisk"
+    },
+    "id" : "101",
+    "superClasses" : [ "31" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActiveDevice",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActiveDevice"
+    },
+    "id" : "16",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SoftwareRisk",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SoftwareRisk"
+    },
+    "id" : "103",
+    "superClasses" : [ "31" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActiveImplant",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActiveImplant"
+    },
+    "id" : "19",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#High",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "High"
+    },
+    "id" : "68",
+    "superClasses" : [ "10" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Severity",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Severity",
+      "en" : "Risk Severity"
+    },
+    "subClasses" : [ "149", "150", "151" ],
+    "comment" : {
+      "en" : "Represents the level of severity of a risk associated with a medical device."
+    },
+    "id" : "148"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Device",
+      "en" : "Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001",
+      "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+      "comment" : {
+        "en" : "Device involved in incident with ID DEV-001"
+      },
+      "labels" : {
+        "IRI-based" : "Device_DEV-001",
+        "en" : "device"
+      }
+    } ],
+    "comment" : {
+      "en" : "Represents a medical device that may be involved in incidents and associated risks."
+    },
+    "id" : "12"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "RiskClass",
+      "en" : "Risk Class"
+    },
+    "subClasses" : [ "152", "51", "153", "154" ],
+    "comment" : {
+      "en" : "Represents the regulatory risk classification of a medical device according to its potential risk level."
+    },
+    "id" : "52"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ProductQuality",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ProductQuality"
+    },
+    "id" : "123",
+    "superClasses" : [ "41" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Serious",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Serious"
+    },
+    "id" : "149",
+    "superClasses" : [ "148" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIII",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassIII"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001",
+      "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+      "comment" : {
+        "en" : "Device involved in incident with ID DEV-001"
+      },
+      "labels" : {
+        "IRI-based" : "Device_DEV-001",
+        "en" : "device"
+      }
+    } ],
+    "id" : "152",
+    "superClasses" : [ "52" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Closed",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Closed"
+    },
+    "id" : "116",
+    "superClasses" : [ "98" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Critical",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Critical"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003",
+      "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+      "comment" : {
+        "en" : "Risk associated to incident with ID RSK-003"
+      },
+      "labels" : {
+        "IRI-based" : "Risk_RSK-003",
+        "en" : "risk"
+      }
+    } ],
+    "id" : "150",
+    "superClasses" : [ "148" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Low",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Low"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003",
+      "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+      "comment" : {
+        "en" : "Risk associated to incident with ID RSK-003"
+      },
+      "labels" : {
+        "IRI-based" : "Risk_RSK-003",
+        "en" : "risk"
+      }
+    } ],
+    "id" : "69",
+    "superClasses" : [ "10" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#PatientHarm",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "PatientHarm"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003",
+      "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+      "comment" : {
+        "en" : "Risk associated to incident with ID RSK-003"
+      },
+      "labels" : {
+        "IRI-based" : "Risk_RSK-003",
+        "en" : "risk"
+      }
+    } ],
+    "id" : "120",
+    "superClasses" : [ "41" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIIa",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassIIa"
+    },
+    "id" : "153",
+    "superClasses" : [ "52" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIIb",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassIIb"
+    },
+    "id" : "154",
+    "superClasses" : [ "52" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisks/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Risk",
+      "en" : "Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003",
+      "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+      "comment" : {
+        "en" : "Risk associated to incident with ID RSK-003"
+      },
+      "labels" : {
+        "IRI-based" : "Risk_RSK-003",
+        "en" : "risk"
+      }
+    } ],
+    "comment" : {
+      "en" : "Represents a potential hazard or issue associated with a medical device that may lead to an incident."
+    },
+    "id" : "125"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SelfTestDevice",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SelfTestDevice"
+    },
+    "id" : "18",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Moderate",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Moderate"
+    },
+    "id" : "151",
+    "superClasses" : [ "148" ]
+  } ],
+  "property" : [ {
+    "id" : "3",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "7",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "11",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "22",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "48",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "50",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "28",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "53",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "29",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "63",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "65",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "67",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "70",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "71",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "73",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "75",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "76",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "77",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "78",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "79",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "83",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "84",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "85",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "86",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "87",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "88",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "89",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "90",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "91",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "92",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "93",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "94",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "26",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "107",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "27",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "112",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "114",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "117",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "118",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "119",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "121",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "124",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "126",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "128",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "129",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "130",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "131",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "132",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "133",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "134",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "135",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "136",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "137",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "138",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "139",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "25",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "140",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "141",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "142",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "143",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "144",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "145",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "146",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "147",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "155",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "156",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "157",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "158",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "159",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "160",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "161",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "162",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "163",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "164",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "165",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "166",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "167",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "168",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "6",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "169",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "24",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "170",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "171",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "172",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "173",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "174",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "175",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "176",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "177",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "178",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "179",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "180",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "181",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "182",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "183",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "184",
+    "type" : "rdfs:SubClassOf"
+  } ],
+  "propertyAttribute" : [ {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCorrectiveAction",
+    "inverse" : "6",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "5",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasCorrectiveAction",
+      "en" : "has corrective action"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "Relates an incident to the corrective actions taken in response to it."
+    },
+    "attributes" : [ "object" ],
+    "id" : "3"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#detectionDate",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "8",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "detectionDate",
+      "en" : "detection date"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "Represents the date when the incident was detected."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "7"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isIvd",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "13",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "isIvd",
+      "en" : "is In Vitro Diagnostic"
+    },
+    "domain" : "12",
+    "comment" : {
+      "en" : "Indicates whether a medical device is an in vitro diagnostic device."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "11"
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#topObjectProperty",
+    "baseIri" : "http://www.w3.org/2002/07/owl",
+    "range" : "23",
+    "label" : {
+      "IRI-based" : "topObjectProperty"
+    },
+    "domain" : "23",
+    "subproperty" : [ "24", "25", "26", "27", "28", "6", "29" ],
+    "attributes" : [ "object", "external" ],
+    "id" : "22"
+  }, {
+    "iri" : "http://schema.org/description",
+    "baseIri" : "http://schema.org",
+    "range" : "49",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://schema.org/description",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "description",
+      "en" : "description"
+    },
+    "domain" : "23",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "48"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#correctiveActionTaken",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "38",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "correctiveActionTaken",
+      "en" : "corrective action taken"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "Indicates whether a corrective action has been carried out."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "50"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice",
+    "inverse" : "53",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "12",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasDevice",
+      "en" : "has device"
+    },
+    "superproperty" : [ "22" ],
+    "domain" : "4",
+    "comment" : {
+      "en" : "Relates a device to an incident it is involved in."
+    },
+    "attributes" : [ "object" ],
+    "id" : "28"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isDeviceOf",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "4",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "isDeviceOf",
+      "en" : "is device of"
+    },
+    "domain" : "12",
+    "comment" : {
+      "en" : "Relates a device to the incident in which it is involved."
+    },
+    "attributes" : [ "object" ],
+    "id" : "53"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#schema:manufacturer",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "54",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://schema.org/manufacturer",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "schema:manufacturer",
+      "en" : "has manufacturer"
+    },
+    "superproperty" : [ "22" ],
+    "domain" : "12",
+    "comment" : {
+      "en" : "Relates a device to its manufacturer."
+    },
+    "attributes" : [ "object" ],
+    "id" : "29"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCompetentAuthority",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "64",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasCompetentAuthority",
+      "en" : "has competent  authority"
+    },
+    "superproperty" : [ "22" ],
+    "domain" : "54",
+    "comment" : {
+      "en" : "Relates an entity to the competent authority responsible for its regulation or oversight."
+    },
+    "attributes" : [ "object", "someValues" ],
+    "id" : "63"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedIncidentRef",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "21",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "eudamedIncidentRef",
+      "en" : "Incident Reference"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "A unique identification number used for reporting serious incidents involving medical devices"
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "65"
+  }, {
+    "range" : "69",
+    "domain" : "68",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "67"
+  }, {
+    "range" : "9",
+    "domain" : "69",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "70"
+  }, {
+    "iri" : "http://xmlns.com/foaf/0.1/name",
+    "baseIri" : "http://xmlns.com/foaf/0.1",
+    "range" : "72",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://xmlns.com/foaf/0.1/",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "name",
+      "en" : "name"
+    },
+    "domain" : "23",
+    "comment" : {
+      "en" : "Represents the name of an entity."
+    },
+    "attributes" : [ "datatype", "external", "functional" ],
+    "id" : "71"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#outcome",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "74",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "outcome",
+      "en" : "outcome"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "Represents the outcome or result of an incident."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "73"
+  }, {
+    "range" : "9",
+    "domain" : "68",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "75"
+  }, {
+    "range" : "44",
+    "domain" : "43",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "76"
+  }, {
+    "range" : "44",
+    "domain" : "47",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "77"
+  }, {
+    "range" : "44",
+    "domain" : "46",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "78"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#devicesAffected",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "35",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "devicesAffected",
+      "en" : "deviced affected"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Specifies the medical devices impacted by a corrective action."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "79"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#countriesAffected",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "32",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "countriesAffected",
+      "en" : "countries affected"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Indicates the countries affected by an incident or corrective action."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "83"
+  }, {
+    "iri" : "http://schema.org/email",
+    "baseIri" : "http://schema.org",
+    "range" : "66",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://schema.org/email",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "email",
+      "en" : "email"
+    },
+    "domain" : "23",
+    "attributes" : [ "datatype", "external", "functional" ],
+    "id" : "84"
+  }, {
+    "range" : "2",
+    "domain" : "18",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "85"
+  }, {
+    "range" : "2",
+    "domain" : "1",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "86"
+  }, {
+    "iri" : "http://schema.org/country",
+    "baseIri" : "http://schema.org",
+    "range" : "62",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://schema.org/Country",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "country",
+      "en" : "country"
+    },
+    "domain" : "23",
+    "comment" : {
+      "en" : "Indicates the country associated with an entity."
+    },
+    "attributes" : [ "datatype", "external", "functional" ],
+    "id" : "87"
+  }, {
+    "range" : "44",
+    "domain" : "45",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "88"
+  }, {
+    "range" : "2",
+    "domain" : "19",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "89"
+  }, {
+    "range" : "2",
+    "domain" : "15",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "90"
+  }, {
+    "range" : "2",
+    "domain" : "14",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "91"
+  }, {
+    "range" : "2",
+    "domain" : "17",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "92"
+  }, {
+    "range" : "2",
+    "domain" : "16",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "93"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#udiDi",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "95",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "udiDi",
+      "en" : "UDI-DI"
+    },
+    "domain" : "12",
+    "comment" : {
+      "en" : "Unique Device Identifier - Device Identifier"
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "94"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCompetentAuthority",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "64",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasCompetentAuthority",
+      "en" : "has competent  authority"
+    },
+    "superproperty" : [ "22" ],
+    "domain" : "54",
+    "comment" : {
+      "en" : "Relates an entity to the competent authority responsible for its regulation or oversight."
+    },
+    "attributes" : [ "object" ],
+    "id" : "26"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedFscaRef",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "33",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "eudamedFscaRef",
+      "en" : "Field Safety Corrective Action Reference"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Unique identifier used to track safety-related actions taken by a manufacturer regarding medical devices on the market."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "107"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasReportingEntity",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "54",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasReportingEntity",
+      "en" : "has reporting entity"
+    },
+    "superproperty" : [ "22" ],
+    "domain" : "4",
+    "comment" : {
+      "en" : "Relates an incident to the entity responsible for reporting it."
+    },
+    "attributes" : [ "object" ],
+    "id" : "27"
+  }, {
+    "iri" : "http://xmlns.com/foaf/0.1/age",
+    "baseIri" : "http://xmlns.com/foaf/0.1",
+    "range" : "106",
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://xmlns.com/foaf/0.1/age",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "age",
+      "en" : "person age"
+    },
+    "domain" : "23",
+    "comment" : {
+      "en" : "Indicates the age of a person."
+    },
+    "attributes" : [ "datatype", "external", "functional" ],
+    "id" : "112"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "58",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "IsImplantable",
+      "en" : "is implantable"
+    },
+    "domain" : "12",
+    "comment" : {
+      "en" : "Indicates whether a medical device is implantable."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "114"
+  }, {
+    "range" : "41",
+    "domain" : "40",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "117"
+  }, {
+    "range" : "98",
+    "domain" : "97",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "118"
+  }, {
+    "range" : "41",
+    "domain" : "120",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "119"
+  }, {
+    "range" : "41",
+    "domain" : "115",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "121"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#imdrfCode",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "113",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "imdrfCode",
+      "en" : "International Medical Device Regulators Forum"
+    },
+    "domain" : "125",
+    "comment" : {
+      "en" : "Standardized alphanumeric identifier used to categorize and describe the details of an incident or corrective action"
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "124"
+  }, {
+    "range" : "98",
+    "domain" : "116",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "126"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#closureDate",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "39",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "closureDate",
+      "en" : "closure date"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Represents the date when an incident or corrective action is closed."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "128"
+  }, {
+    "range" : "31",
+    "domain" : "105",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "129"
+  }, {
+    "range" : "31",
+    "domain" : "34",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "130"
+  }, {
+    "range" : "31",
+    "domain" : "30",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "131"
+  }, {
+    "range" : "31",
+    "domain" : "102",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "132"
+  }, {
+    "range" : "31",
+    "domain" : "104",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "133"
+  }, {
+    "range" : "31",
+    "domain" : "103",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "134"
+  }, {
+    "range" : "31",
+    "domain" : "99",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "135"
+  }, {
+    "range" : "31",
+    "domain" : "96",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "136"
+  }, {
+    "range" : "31",
+    "domain" : "101",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "137"
+  }, {
+    "range" : "31",
+    "domain" : "42",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "138"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#scope",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "110",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "scope",
+      "en" : "scope"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Represents the scope or extent of a corrective action."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "139"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#affectedDeviceType",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "2",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "affectedDeviceType",
+      "en" : "affected device type"
+    },
+    "superproperty" : [ "22" ],
+    "domain" : "125",
+    "comment" : {
+      "en" : "Relates a risk to the type of device it affects."
+    },
+    "attributes" : [ "object" ],
+    "id" : "25"
+  }, {
+    "range" : "10",
+    "domain" : "69",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "140"
+  }, {
+    "range" : "10",
+    "domain" : "9",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "141"
+  }, {
+    "range" : "100",
+    "domain" : "4",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "142"
+  }, {
+    "range" : "55",
+    "domain" : "57",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "143"
+  }, {
+    "range" : "55",
+    "domain" : "56",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "144"
+  }, {
+    "range" : "10",
+    "domain" : "68",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "145"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#actionDate",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "37",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "actionDate",
+      "en" : "action date"
+    },
+    "domain" : "5",
+    "comment" : {
+      "en" : "Represents the date when a corrective action is performed."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "146"
+  }, {
+    "range" : "60",
+    "domain" : "54",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "147"
+  }, {
+    "range" : "154",
+    "domain" : "51",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "155"
+  }, {
+    "range" : "153",
+    "domain" : "152",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "156"
+  }, {
+    "range" : "154",
+    "domain" : "152",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "157"
+  }, {
+    "range" : "154",
+    "domain" : "153",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "158"
+  }, {
+    "range" : "97",
+    "domain" : "116",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "159"
+  }, {
+    "range" : "151",
+    "domain" : "150",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "160"
+  }, {
+    "range" : "149",
+    "domain" : "150",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "161"
+  }, {
+    "range" : "149",
+    "domain" : "151",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "162"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eventDate",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "0",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "eventDate",
+      "en" : "event date"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "Represents the date when the incident occurred."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "163"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#authorizationNumber",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "36",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "authorizationNumber",
+      "en" : "authorization number"
+    },
+    "domain" : "54",
+    "comment" : {
+      "en" : "Represents the authorization number assigned by a regulatory authority."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "164"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#intendedPurpose",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "111",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "intendedPurpose",
+      "en" : "intended purpose"
+    },
+    "domain" : "12",
+    "comment" : {
+      "en" : "Describes the intended purpose of a medical device."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "165"
+  }, {
+    "range" : "152",
+    "domain" : "51",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "166"
+  }, {
+    "range" : "153",
+    "domain" : "51",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "167"
+  }, {
+    "range" : "52",
+    "domain" : "154",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "168"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "4",
+    "annotations" : {
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      }, {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasIncidentAssociated",
+      "en" : "has incident associated"
+    },
+    "superproperty" : [ "22" ],
+    "domain" : "5",
+    "comment" : {
+      "en" : "Relates a corrective action to the incident it is associated with."
+    },
+    "attributes" : [ "object" ],
+    "id" : "6"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedSrn",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "20",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "eudamedSrn",
+      "en" : "EUDAMED Single Registration Number (SRN)"
+    },
+    "domain" : "54",
+    "comment" : {
+      "en" : "A EUDAMED Single Registration Number (SRN) is a unique identification number assigned to economic operators (manufacturers, authorized representatives, and importers) in the European Database on Medical Devices (EUDAMED)"
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "169"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasRisk",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "125",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasRisk",
+      "en" : "has risk"
+    },
+    "superproperty" : [ "22" ],
+    "domain" : "4",
+    "comment" : {
+      "en" : "Relates an incident to the risk associated with it."
+    },
+    "attributes" : [ "object" ],
+    "id" : "24"
+  }, {
+    "range" : "52",
+    "domain" : "152",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "170"
+  }, {
+    "range" : "148",
+    "domain" : "151",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "171"
+  }, {
+    "range" : "52",
+    "domain" : "153",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "172"
+  }, {
+    "range" : "52",
+    "domain" : "51",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "173"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsActive",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "59",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "IsActive",
+      "en" : "is active"
+    },
+    "domain" : "12",
+    "comment" : {
+      "en" : "Indicates whether a medical device is active."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "174"
+  }, {
+    "range" : "148",
+    "domain" : "150",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "175"
+  }, {
+    "range" : "148",
+    "domain" : "149",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "176"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#reportDate",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "108",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "reportDate",
+      "en" : "report date"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "Represents the date when an incident or corrective action is reported."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "177"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsReusable",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "61",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "en",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "IsReusable",
+      "en" : "is reusable"
+    },
+    "domain" : "12",
+    "comment" : {
+      "en" : "Indicates whether a medical device is reusable."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "178"
+  }, {
+    "range" : "81",
+    "domain" : "80",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "179"
+  }, {
+    "range" : "41",
+    "domain" : "82",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "180"
+  }, {
+    "iri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#patienSex",
+    "baseIri" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+    "range" : "109",
+    "annotations" : {
+      "date" : [ {
+        "identifier" : "date",
+        "language" : "undefined",
+        "value" : "2026-04-19T16:30:00",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "lorena.aranda",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "patienSex",
+      "en" : "patient sex"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "Indicates the sex of the patient involved in an incident."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "181"
+  }, {
+    "range" : "41",
+    "domain" : "122",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "182"
+  }, {
+    "range" : "81",
+    "domain" : "127",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "183"
+  }, {
+    "range" : "41",
+    "domain" : "123",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "184"
+  } ]
+}

@@ -1,0 +1,997 @@
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology> <http://www.w3.org/2002/07/owl#versionIRI> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology> <http://purl.org/dc/terms/title> "Risk and Incidents associated to Medical Devices"@en .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/dc/elements/1.1/creator
+<http://purl.org/dc/elements/1.1/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/elements/1.1/date
+<http://purl.org/dc/elements/1.1/date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled
+<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/1999/02/22-rdf-syntax-ns#sameAs
+<http://www.w3.org/1999/02/22-rdf-syntax-ns#sameAs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Datatypes
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/2001/XMLSchema#date
+<http://www.w3.org/2001/XMLSchema#date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#affectedDeviceType
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#affectedDeviceType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#affectedDeviceType> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#affectedDeviceType> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#affectedDeviceType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#affectedDeviceType> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#affectedDeviceType> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#affectedDeviceType> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a risk to the type of device it affects."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#affectedDeviceType> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#affectedDeviceType> <http://www.w3.org/2000/01/rdf-schema#label> "affected device type"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCompetentAuthority
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCompetentAuthority> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CompetentAuthority> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCompetentAuthority> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCompetentAuthority> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an entity to the competent authority responsible for its regulation or oversight."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#label> "has competent  authority"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCorrectiveAction
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCorrectiveAction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCorrectiveAction> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCorrectiveAction> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCorrectiveAction> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an incident to the corrective actions taken in response to it."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#label> "has corrective action"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isDeviceOf> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a device to an incident it is involved in."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice> <http://www.w3.org/2000/01/rdf-schema#label> "has device"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a corrective action to the incident it is associated with."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated> <http://www.w3.org/2000/01/rdf-schema#label> "has incident associated"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasReportingEntity
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasReportingEntity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasReportingEntity> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasReportingEntity> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasReportingEntity> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasReportingEntity> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasReportingEntity> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasReportingEntity> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an incident to the entity responsible for reporting it."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasReportingEntity> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasReportingEntity> <http://www.w3.org/2000/01/rdf-schema#label> "has reporting entity"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasRisk
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasRisk> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasRisk> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasRisk> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasRisk> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasRisk> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an incident to the risk associated with it."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasRisk> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasRisk> <http://www.w3.org/2000/01/rdf-schema#label> "has risk"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isDeviceOf
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isDeviceOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isDeviceOf> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isDeviceOf> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isDeviceOf> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isDeviceOf> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isDeviceOf> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a device to the incident in which it is involved."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isDeviceOf> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isDeviceOf> <http://www.w3.org/2000/01/rdf-schema#label> "is device of"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#schema:manufacturer
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#schema:manufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#schema:manufacturer> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#schema:manufacturer> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#schema:manufacturer> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#schema:manufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a device to its manufacturer."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#schema:manufacturer> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://schema.org/manufacturer" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#schema:manufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "has manufacturer"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# http://schema.org/country
+<http://schema.org/country> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://schema.org/country> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://schema.org/country> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://schema.org/country> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the country associated with an entity."@en .
+<http://schema.org/country> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://schema.org/Country" .
+<http://schema.org/country> <http://www.w3.org/2000/01/rdf-schema#label> "country"@en .
+# 
+# http://schema.org/description
+<http://schema.org/description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://schema.org/description> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://schema.org/description> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://schema.org/description" .
+<http://schema.org/description> <http://www.w3.org/2000/01/rdf-schema#label> "description"@en .
+# 
+# http://schema.org/email
+<http://schema.org/email> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://schema.org/email> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://schema.org/email> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://schema.org/email> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://schema.org/email" .
+<http://schema.org/email> <http://www.w3.org/2000/01/rdf-schema#label> "email"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsActive
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsActive> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsActive> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsActive> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsActive> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsActive> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsActive> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsActive> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether a medical device is active."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsActive> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsActive> <http://www.w3.org/2000/01/rdf-schema#label> "is active"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether a medical device is implantable."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable> <http://www.w3.org/2000/01/rdf-schema#label> "is implantable"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsReusable
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsReusable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsReusable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsReusable> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsReusable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsReusable> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsReusable> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsReusable> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether a medical device is reusable."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsReusable> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology"@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsReusable> <http://www.w3.org/2000/01/rdf-schema#label> "is reusable"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#actionDate
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#actionDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#actionDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#actionDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#actionDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#actionDate> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#actionDate> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#actionDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the date when a corrective action is performed."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#actionDate> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#actionDate> <http://www.w3.org/2000/01/rdf-schema#label> "action date"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#authorizationNumber
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#authorizationNumber> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#authorizationNumber> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#authorizationNumber> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#authorizationNumber> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#authorizationNumber> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#authorizationNumber> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#authorizationNumber> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the authorization number assigned by a regulatory authority."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#authorizationNumber> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#authorizationNumber> <http://www.w3.org/2000/01/rdf-schema#label> "authorization number"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#closureDate
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#closureDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#closureDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#closureDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#closureDate> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#closureDate> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#closureDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the date when an incident or corrective action is closed."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#closureDate> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#closureDate> <http://www.w3.org/2000/01/rdf-schema#label> "closure date"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#correctiveActionTaken
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#correctiveActionTaken> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#correctiveActionTaken> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#correctiveActionTaken> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#correctiveActionTaken> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#correctiveActionTaken> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#correctiveActionTaken> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#correctiveActionTaken> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether a corrective action has been carried out."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#correctiveActionTaken> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#correctiveActionTaken> <http://www.w3.org/2000/01/rdf-schema#label> "corrective action taken"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#countriesAffected
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#countriesAffected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#countriesAffected> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#countriesAffected> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#countriesAffected> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#countriesAffected> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#countriesAffected> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the countries affected by an incident or corrective action."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#countriesAffected> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#countriesAffected> <http://www.w3.org/2000/01/rdf-schema#label> "countries affected"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#detectionDate
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#detectionDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#detectionDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#detectionDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#detectionDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#detectionDate> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#detectionDate> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#detectionDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the date when the incident was detected."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#detectionDate> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#detectionDate> <http://www.w3.org/2000/01/rdf-schema#label> "detection date"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#devicesAffected
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#devicesAffected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#devicesAffected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#devicesAffected> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#devicesAffected> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#devicesAffected> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#devicesAffected> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#devicesAffected> <http://www.w3.org/2000/01/rdf-schema#comment> "Specifies the medical devices impacted by a corrective action."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#devicesAffected> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#devicesAffected> <http://www.w3.org/2000/01/rdf-schema#label> "deviced affected"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedFscaRef
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedFscaRef> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedFscaRef> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedFscaRef> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedFscaRef> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedFscaRef> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedFscaRef> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedFscaRef> <http://www.w3.org/2000/01/rdf-schema#comment> "Unique identifier used to track safety-related actions taken by a manufacturer regarding medical devices on the market."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedFscaRef> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedFscaRef> <http://www.w3.org/2000/01/rdf-schema#label> "Field Safety Corrective Action Reference"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedIncidentRef
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedIncidentRef> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedIncidentRef> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedIncidentRef> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedIncidentRef> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedIncidentRef> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedIncidentRef> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedIncidentRef> <http://www.w3.org/2000/01/rdf-schema#comment> "A unique identification number used for reporting serious incidents involving medical devices"@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedIncidentRef> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedIncidentRef> <http://www.w3.org/2000/01/rdf-schema#label> "Incident Reference"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedSrn
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedSrn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedSrn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedSrn> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedSrn> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedSrn> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedSrn> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedSrn> <http://www.w3.org/2000/01/rdf-schema#comment> "A EUDAMED Single Registration Number (SRN) is a unique identification number assigned to economic operators (manufacturers, authorized representatives, and importers) in the European Database on Medical Devices (EUDAMED)"@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedSrn> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedSrn> <http://www.w3.org/2000/01/rdf-schema#label> "EUDAMED Single Registration Number (SRN)"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eventDate
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eventDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eventDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eventDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eventDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eventDate> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eventDate> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eventDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the date when the incident occurred."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eventDate> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eventDate> <http://www.w3.org/2000/01/rdf-schema#label> "event date"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#imdrfCode
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#imdrfCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#imdrfCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#imdrfCode> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#imdrfCode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#imdrfCode> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#imdrfCode> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#imdrfCode> <http://www.w3.org/2000/01/rdf-schema#comment> "Standardized alphanumeric identifier used to categorize and describe the details of an incident or corrective action"@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#imdrfCode> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#imdrfCode> <http://www.w3.org/2000/01/rdf-schema#label> "International Medical Device Regulators Forum"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#intendedPurpose
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#intendedPurpose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#intendedPurpose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#intendedPurpose> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#intendedPurpose> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#comment> "Describes the intended purpose of a medical device."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#label> "intended purpose"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isIvd
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isIvd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isIvd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isIvd> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isIvd> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isIvd> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isIvd> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isIvd> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether a medical device is an in vitro diagnostic device."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isIvd> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isIvd> <http://www.w3.org/2000/01/rdf-schema#label> "is In Vitro Diagnostic"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#outcome
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#outcome> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#outcome> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#outcome> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#outcome> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#outcome> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#outcome> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#outcome> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the outcome or result of an incident."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#outcome> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#outcome> <http://www.w3.org/2000/01/rdf-schema#label> "outcome"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#patienSex
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#patienSex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#patienSex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#patienSex> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#patienSex> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#patienSex> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#patienSex> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#patienSex> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the sex of the patient involved in an incident."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#patienSex> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#patienSex> <http://www.w3.org/2000/01/rdf-schema#label> "patient sex"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#reportDate
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#reportDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#reportDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#reportDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#reportDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#reportDate> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#reportDate> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#reportDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the date when an incident or corrective action is reported."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#reportDate> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#reportDate> <http://www.w3.org/2000/01/rdf-schema#label> "report date"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#scope
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#scope> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#scope> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#scope> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#scope> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#scope> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#scope> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the scope or extent of a corrective action."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#scope> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#scope> <http://www.w3.org/2000/01/rdf-schema#label> "scope"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#udiDi
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#udiDi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#udiDi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#udiDi> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#udiDi> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#udiDi> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#udiDi> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#udiDi> <http://www.w3.org/2000/01/rdf-schema#comment> "Unique Device Identifier - Device Identifier"@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#udiDi> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#udiDi> <http://www.w3.org/2000/01/rdf-schema#label> "UDI-DI"@en .
+# 
+# http://xmlns.com/foaf/0.1/age
+<http://xmlns.com/foaf/0.1/age> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://xmlns.com/foaf/0.1/age> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://xmlns.com/foaf/0.1/age> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<http://xmlns.com/foaf/0.1/age> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the age of a person."@en .
+<http://xmlns.com/foaf/0.1/age> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://xmlns.com/foaf/0.1/age" .
+<http://xmlns.com/foaf/0.1/age> <http://www.w3.org/2000/01/rdf-schema#label> "person age"@en .
+# 
+# http://xmlns.com/foaf/0.1/name
+<http://xmlns.com/foaf/0.1/name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://xmlns.com/foaf/0.1/name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://xmlns.com/foaf/0.1/name> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://xmlns.com/foaf/0.1/name> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the name of an entity."@en .
+<http://xmlns.com/foaf/0.1/name> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://xmlns.com/foaf/0.1/" .
+<http://xmlns.com/foaf/0.1/name> <http://www.w3.org/2000/01/rdf-schema#label> "name"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://schema.org/Event
+<http://schema.org/Event> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType> <http://www.w3.org/2000/01/rdf-schema#comment> "Type of the corrective action taked"@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType> <http://www.w3.org/2000/01/rdf-schema#label> "Action Type"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActiveDevice
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActiveImplant
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActiveImplant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActiveImplant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassI
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassI> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIII
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIII> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIII> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIIa
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIIa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIIa> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIIb
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIIb> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIIb> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Closed
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Closed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Closed> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Status> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Closed> <http://www.w3.org/2002/07/owl#disjointWith> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Open> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CompetentAuthority
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CompetentAuthority> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CompetentAuthority> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CompetentAuthority> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the regulatory authority responsible for overseeing medical devices and related incidents."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#label> "Compentent Authority"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ContaminationRisk
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ContaminationRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#onClass> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> .
+_:genid1 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents an action taken to correct or prevent issues related to a medical device or incident."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#label> "Corrective Action"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Critical
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Critical> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Critical> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Severity> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CybersecurityRisk
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CybersecurityRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CybersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2 .
+_:genid2 <http://www.w3.org/2002/07/owl#onClass> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer> .
+_:genid2 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid2 <http://www.w3.org/2002/07/owl#onProperty> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#schema:manufacturer> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents a medical device that may be involved in incidents and associated risks."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> <http://www.w3.org/2000/01/rdf-schema#label> "Device"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceFailure
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceFailure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceFailure> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DevicePerformance
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DevicePerformance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DevicePerformance> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceSafety
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceSafety> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceSafety> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the type or category of a medical device based on its characteristics or intended use."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType> <http://www.w3.org/2000/01/rdf-schema#label> "Device Type"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DiagnosticError
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DiagnosticError> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DiagnosticError> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DiagnosticRisk
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DiagnosticRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DiagnosticRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#High
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#High> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#High> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Probability> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IVDR
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IVDR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IVDR> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RegulatoryFramework> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ImplantableActiveDevice
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ImplantableActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ImplantableActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ImplantableDevice
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ImplantableDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InSituCorrection
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InSituCorrection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InVitroDiagnosticDevice
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InVitroDiagnosticDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://schema.org/Event> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid3 .
+_:genid3 <http://www.w3.org/2002/07/owl#onClass> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> .
+_:genid3 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid3 <http://www.w3.org/2002/07/owl#onProperty> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid4 .
+_:genid4 <http://www.w3.org/2002/07/owl#onClass> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk> .
+_:genid4 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid4 <http://www.w3.org/2002/07/owl#onProperty> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasRisk> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents an event or occurrence involving a medical device that may lead to or result from a risk."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> <http://www.w3.org/2000/01/rdf-schema#label> "Incident"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IncidentType
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IncidentType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IncidentType> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IncidentType> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IncidentType> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the classification of an incident based on its nature or severity."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IncidentType> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IncidentType> <http://www.w3.org/2000/01/rdf-schema#label> "Incident Type"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InfectionRisk
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InfectionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InjuryRisk
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InjuryRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InterferenceRisk
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InterferenceRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InterferenceRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Low
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Low> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Low> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Probability> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MDR
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MDR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MDR> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RegulatoryFramework> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MalfunctionRisk
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MalfunctionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology/foaf:Organization> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid5 .
+_:genid5 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CompetentAuthority> .
+_:genid5 <http://www.w3.org/2002/07/owl#onProperty> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCompetentAuthority> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the organization responsible for manufacturing a medical device."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "Manufacturer"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MaterialRisk
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MaterialRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Medium
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Medium> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Medium> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Probability> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Moderate
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Moderate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Moderate> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Severity> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#NearMissIncident
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#NearMissIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IncidentType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Open
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Open> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Open> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Status> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#PatientHarm
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#PatientHarm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#PatientHarm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Probability
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Probability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Probability> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Probability> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Probability> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the likelihood of occurrence of a risk associated with a medical device."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Probability> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Probability> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Probability"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ProductQuality
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ProductQuality> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ProductQuality> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RadiationRisk
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RadiationRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RadiationRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Recall
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Recall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Recall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RegulatoryFramework
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RegulatoryFramework> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RegulatoryFramework> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RegulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the set of regulations and standards governing medical devices and related incidents."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RegulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RegulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RegulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#label> "Regulatory Framework"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents a potential hazard or issue associated with a medical device that may lead to an incident."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisks/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk> <http://www.w3.org/2000/01/rdf-schema#label> "Risk"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents a high-level category used to classify risks associated with medical devices."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskCategory> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Category"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the regulatory risk classification of a medical device according to its potential risk level."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskClass> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Class"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents a specific type of risk associated with a medical device."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Type"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SafetyAlert
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SafetyAlert> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SelfTestDevice
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SelfTestDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SelfTestDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Serious
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Serious> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Serious> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Severity> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SeriousIncident
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SeriousIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IncidentType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Severity
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Severity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Severity> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Severity> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Severity> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the level of severity of a risk associated with a medical device."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Severity> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Severity> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Severity"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SingleUseDevice
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SingleUseDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#DeviceType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SoftwareRisk
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SoftwareRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#RiskType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Status
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Status> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Status> <http://purl.org/dc/elements/1.1/creator> "lorena.aranda" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Status> <http://purl.org/dc/elements/1.1/date> "2026-04-19T16:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Status> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the current state or status of an entity, such as an incident or corrective action."@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Status> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "htthttp://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Status> <http://www.w3.org/2000/01/rdf-schema#label> "Corrective Action Status"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#UserNotice
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#UserNotice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#UserNotice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActionType> .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology/foaf:Organization
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology/foaf:Organization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Open> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SafetyAlert> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasIncidentAssociated> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001> <http://schema.org/description> "Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0 - 3.0" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#actionDate> "2024-02-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#countriesAffected> "EU-wide" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#devicesAffected> "850"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedFscaRef> "EU-FSCA-2024-000001" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#scope> "All HeartMate 3 LVAD units implanted since 2020" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Corrective action taken with ID FSCA-001"@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CorrectiveAction_FSCA-001> <http://www.w3.org/2000/01/rdf-schema#label> "correctiva action"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIII> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ImplantableActiveDevice> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#MDR> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#schema:manufacturer> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsActive> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsReusable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#intendedPurpose> "Ventricular assist device for end-stage heart failure" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#isIvd> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#udiDi> "(01)00380740009095" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001> <http://xmlns.com/foaf/0.1/name> "HeartMate 3 LVAD" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Device involved in incident with ID DEV-001"@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001> <http://www.w3.org/2000/01/rdf-schema#label> "device"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#SeriousIncident> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasDevice> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasReportingEntity> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasRisk> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://schema.org/country> "Germany" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://schema.org/description> "Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocaridography." .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#correctiveActionTaken> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#detectionDate> "2024-01-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedIncidentRef> "EU-INC-2024-000001" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eventDate> "2024-01-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#outcome> "Serious patient injury - embolic stroke" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#patienSex> "Male" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#reportDate> "2021-01-15"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://xmlns.com/foaf/0.1/age> "58"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Medical incident with ID INC-001"@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Incident_INC-001> <http://www.w3.org/2000/01/rdf-schema#label> "incident"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#hasCompetentAuthority> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Health_Products_Regulatory_Authority_(HPRA)> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001> <http://schema.org/country> "Ireland" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001> <http://schema.org/email> "regulatory@medtronic.com" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#authorizationNumber> "IE/2017/001234" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#eudamedSrn> "SRN-IE-MED-0001" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001> <http://xmlns.com/foaf/0.1/name> "Medtronic plc" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#sameAs> "https://dbpedia.org/page/Medtronic" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Manufacturer of the device implicated in incident with ID MAN-001"@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Manufacturer_MAN-001> <http://www.w3.org/2000/01/rdf-schema#label> "manufacturer"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Critical> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#InjuryRisk> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Low> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#PatientHarm> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#affectedDeviceType> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Device_DEV-001> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003> <http://schema.org/description> "Thrombus formation on device surface causing embolic events" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#imdrfCode> "A0201" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003> <http://xmlns.com/foaf/0.1/name> "Thrombosis - device-related" .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk associated to incident with ID RSK-003"@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Risk_RSK-003> <http://www.w3.org/2000/01/rdf-schema#label> "risk"@en .
+# 
+# http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Health_Products_Regulatory_Authority_(HPRA)
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Health_Products_Regulatory_Authority_(HPRA)> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Health_Products_Regulatory_Authority_(HPRA)> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#CompetentAuthority> .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Health_Products_Regulatory_Authority_(HPRA)> <http://www.w3.org/2000/01/rdf-schema#comment> "Regulatory framework"@en .
+<http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Health_Products_Regulatory_Authority_(HPRA)> <http://www.w3.org/2000/01/rdf-schema#label> "HPRA"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    General axioms
+# #
+# #################################################################
+# 
+# 
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid6 <http://www.w3.org/2002/07/owl#members> _:genid10 .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid9 .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid8 .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid7 .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIIb> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIIa> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassIII> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ClassI> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid11 <http://www.w3.org/2002/07/owl#members> _:genid14 .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid13 .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid12 .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Serious> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Moderate> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Critical> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid15 <http://www.w3.org/2002/07/owl#members> _:genid18 .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid17 .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid16 .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Medium> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Low> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#High> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Rules
+# #
+# #################################################################
+# 
+# 
+<http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+_:genid19 <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid19 <http://www.w3.org/2000/01/rdf-schema#comment> "" .
+_:genid19 <http://www.w3.org/2000/01/rdf-schema#label> "ClosedCorrectiveAction" .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid19 <http://www.w3.org/2003/11/swrl#body> _:genid20 .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid21 .
+_:genid21 <http://www.w3.org/2003/11/swrl#argument2> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d> .
+_:genid21 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/a> .
+_:genid21 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#closureDate> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid19 <http://www.w3.org/2003/11/swrl#head> _:genid22 .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid23 .
+_:genid23 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/a> .
+_:genid23 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#Closed> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid24 <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid24 <http://www.w3.org/2000/01/rdf-schema#comment> "" .
+_:genid24 <http://www.w3.org/2000/01/rdf-schema#label> "isActive" .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid24 <http://www.w3.org/2003/11/swrl#body> _:genid27 .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid25 .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid26 .
+_:genid26 <http://www.w3.org/2003/11/swrl#argument2> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid26 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d> .
+_:genid26 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid28 .
+_:genid28 <http://www.w3.org/2003/11/swrl#argument2> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid28 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d> .
+_:genid28 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsActive> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid24 <http://www.w3.org/2003/11/swrl#head> _:genid29 .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid30 .
+_:genid30 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d> .
+_:genid30 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ActiveDevice> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid31 <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid31 <http://www.w3.org/2000/01/rdf-schema#comment> "" .
+_:genid31 <http://www.w3.org/2000/01/rdf-schema#label> "IsImplantableAndActive" .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid31 <http://www.w3.org/2003/11/swrl#body> _:genid34 .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid32 .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid33 .
+_:genid33 <http://www.w3.org/2003/11/swrl#argument2> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid33 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d> .
+_:genid33 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsActive> .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid35 .
+_:genid35 <http://www.w3.org/2003/11/swrl#argument2> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid35 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d> .
+_:genid35 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#IsImplantable> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid31 <http://www.w3.org/2003/11/swrl#head> _:genid36 .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid37 .
+_:genid37 <http://www.w3.org/2003/11/swrl#argument1> <http://www.semanticweb.org/lorena/ontologies/2026/3/RiskIncidentMedicalDevice/d> .
+_:genid37 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.uoc.edu/knowledgeManagement/medicalDeviceRisksandIncidents/Ontology#ImplantableActiveDevice> .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
